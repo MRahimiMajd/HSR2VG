@@ -1,0 +1,609 @@
+trait,sp,map,r,arrow,panel
+LMA,UCAM Maize - UNL Maize,hsr,0.2265897182744167,False,a
+LMA,UCAM Maize - UNL Maize,eccentricity_weighted_map,0.198840558796683,False,a
+LMA,UCAM Maize - UNL Maize,closeness_weighted_map,0.1978800239345397,False,a
+LMA,UCAM Maize - UNL Maize,degree_map,0.2941492021704551,True,a
+LMA,UCAM Maize - UNL Sorghum,hsr,-0.0962217176505999,False,a
+LMA,UCAM Maize - UNL Sorghum,eccentricity_weighted_map,-0.2544885732113946,False,a
+LMA,UCAM Maize - UNL Sorghum,closeness_weighted_map,0.0469424219279802,True,a
+LMA,UCAM Maize - UNL Sorghum,degree_map,-0.0556626182067686,False,a
+LMA,UCAM Maize - UNL Soybean,hsr,0.5317822603230624,False,a
+LMA,UCAM Maize - UNL Soybean,eccentricity_weighted_map,0.5055550000364069,False,a
+LMA,UCAM Maize - UNL Soybean,closeness_weighted_map,0.3369390705954113,False,a
+LMA,UCAM Maize - UNL Soybean,degree_map,0.3015364633035796,False,a
+LMA,UCAM Maize - ANGERS,hsr,0.1603125279067493,False,a
+LMA,UCAM Maize - ANGERS,eccentricity_weighted_map,0.2691051199402936,False,a
+LMA,UCAM Maize - ANGERS,closeness_weighted_map,0.1525710820036942,False,a
+LMA,UCAM Maize - ANGERS,degree_map,0.6337240492154512,True,a
+LMA,UCAM Maize - LOPEX,hsr,0.429555912354122,False,a
+LMA,UCAM Maize - LOPEX,eccentricity_weighted_map,0.2922047360186226,False,a
+LMA,UCAM Maize - LOPEX,closeness_weighted_map,0.2294675354946168,False,a
+LMA,UCAM Maize - LOPEX,degree_map,0.4779702772937191,True,a
+LMA,UNL Maize - UCAM Maize,hsr,0.2658754738621834,False,a
+LMA,UNL Maize - UCAM Maize,eccentricity_weighted_map,0.3903838382176584,False,a
+LMA,UNL Maize - UCAM Maize,closeness_weighted_map,0.3514137711172075,False,a
+LMA,UNL Maize - UCAM Maize,degree_map,0.4177973756465606,True,a
+LMA,UNL Maize - UNL Sorghum,hsr,0.2613861653581523,False,a
+LMA,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.4233051486233425,True,a
+LMA,UNL Maize - UNL Sorghum,closeness_weighted_map,0.3446822191393425,False,a
+LMA,UNL Maize - UNL Sorghum,degree_map,0.177815170301598,False,a
+LMA,UNL Maize - UNL Soybean,hsr,0.8703657861506184,False,a
+LMA,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.8488976364936609,False,a
+LMA,UNL Maize - UNL Soybean,closeness_weighted_map,0.8593638109049717,False,a
+LMA,UNL Maize - UNL Soybean,degree_map,0.7043360413229808,False,a
+LMA,UNL Maize - ANGERS,hsr,0.5194627801701643,False,a
+LMA,UNL Maize - ANGERS,eccentricity_weighted_map,0.6333592093103777,False,a
+LMA,UNL Maize - ANGERS,closeness_weighted_map,0.3870261827993797,False,a
+LMA,UNL Maize - ANGERS,degree_map,0.8251358054375069,True,a
+LMA,UNL Maize - LOPEX,hsr,0.4980627350646572,False,a
+LMA,UNL Maize - LOPEX,eccentricity_weighted_map,0.7701494276137056,True,a
+LMA,UNL Maize - LOPEX,closeness_weighted_map,0.3631540662054836,False,a
+LMA,UNL Maize - LOPEX,degree_map,0.4896089555269053,False,a
+LMA,UNL Sorghum - UCAM Maize,hsr,0.3286067250477819,False,a
+LMA,UNL Sorghum - UCAM Maize,eccentricity_weighted_map,0.3932852944550434,True,a
+LMA,UNL Sorghum - UCAM Maize,closeness_weighted_map,0.1188593667899439,False,a
+LMA,UNL Sorghum - UCAM Maize,degree_map,-0.1315211436651688,False,a
+LMA,UNL Sorghum - UNL Maize,hsr,0.176901666107293,False,a
+LMA,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.1408227787978802,False,a
+LMA,UNL Sorghum - UNL Maize,closeness_weighted_map,0.2106688496815428,True,a
+LMA,UNL Sorghum - UNL Maize,degree_map,0.170520502738056,False,a
+LMA,UNL Sorghum - UNL Soybean,hsr,0.1554154087395839,False,a
+LMA,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.1756746412679527,False,a
+LMA,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.2945837531269946,False,a
+LMA,UNL Sorghum - UNL Soybean,degree_map,0.3888330063801919,True,a
+LMA,UNL Sorghum - ANGERS,hsr,0.3238310225242325,False,a
+LMA,UNL Sorghum - ANGERS,eccentricity_weighted_map,0.2392745345589852,False,a
+LMA,UNL Sorghum - ANGERS,closeness_weighted_map,0.2621907292386214,False,a
+LMA,UNL Sorghum - ANGERS,degree_map,0.7922089904432807,True,a
+LMA,UNL Sorghum - LOPEX,hsr,0.5982195837874407,False,a
+LMA,UNL Sorghum - LOPEX,eccentricity_weighted_map,0.397022972216122,False,a
+LMA,UNL Sorghum - LOPEX,closeness_weighted_map,0.5060579577817368,False,a
+LMA,UNL Sorghum - LOPEX,degree_map,0.2634349918949898,False,a
+LMA,UNL Soybean - UCAM Maize,hsr,-0.2836732654538269,False,a
+LMA,UNL Soybean - UCAM Maize,eccentricity_weighted_map,-0.150499914222134,False,a
+LMA,UNL Soybean - UCAM Maize,closeness_weighted_map,-0.140898523262255,False,a
+LMA,UNL Soybean - UCAM Maize,degree_map,-0.1787919019149894,False,a
+LMA,UNL Soybean - UNL Maize,hsr,0.088563083914137,False,a
+LMA,UNL Soybean - UNL Maize,eccentricity_weighted_map,0.2683401506075289,True,a
+LMA,UNL Soybean - UNL Maize,closeness_weighted_map,0.1148929232372313,False,a
+LMA,UNL Soybean - UNL Maize,degree_map,0.1565933465438562,False,a
+LMA,UNL Soybean - UNL Sorghum,hsr,0.1828703567154532,False,a
+LMA,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,-0.3514459771857955,False,a
+LMA,UNL Soybean - UNL Sorghum,closeness_weighted_map,-0.1739048437803187,False,a
+LMA,UNL Soybean - UNL Sorghum,degree_map,0.7242492793513555,True,a
+LMA,UNL Soybean - ANGERS,hsr,0.1915861935159885,False,a
+LMA,UNL Soybean - ANGERS,eccentricity_weighted_map,-0.0542607414294024,False,a
+LMA,UNL Soybean - ANGERS,closeness_weighted_map,-0.0751100418642207,False,a
+LMA,UNL Soybean - ANGERS,degree_map,0.5948885457637287,True,a
+LMA,UNL Soybean - LOPEX,hsr,0.0514388927686146,False,a
+LMA,UNL Soybean - LOPEX,eccentricity_weighted_map,-0.0795312810404939,False,a
+LMA,UNL Soybean - LOPEX,closeness_weighted_map,-0.0213889117167321,False,a
+LMA,UNL Soybean - LOPEX,degree_map,0.3129863950283373,True,a
+LMA,ANGERS - UCAM Maize,hsr,0.2642258656958693,False,a
+LMA,ANGERS - UCAM Maize,eccentricity_weighted_map,0.1627264306978624,False,a
+LMA,ANGERS - UCAM Maize,closeness_weighted_map,0.2539268425991924,False,a
+LMA,ANGERS - UCAM Maize,degree_map,0.4749059949612698,True,a
+LMA,ANGERS - UNL Maize,hsr,0.2137807098771151,False,a
+LMA,ANGERS - UNL Maize,eccentricity_weighted_map,0.2465747259623681,False,a
+LMA,ANGERS - UNL Maize,closeness_weighted_map,0.4199639986133117,True,a
+LMA,ANGERS - UNL Maize,degree_map,0.1663886728757458,False,a
+LMA,ANGERS - UNL Sorghum,hsr,0.222692155784612,False,a
+LMA,ANGERS - UNL Sorghum,eccentricity_weighted_map,0.2885829979797427,False,a
+LMA,ANGERS - UNL Sorghum,closeness_weighted_map,0.1523692598574227,False,a
+LMA,ANGERS - UNL Sorghum,degree_map,0.4958499410286578,True,a
+LMA,ANGERS - UNL Soybean,hsr,0.4152946544113917,False,a
+LMA,ANGERS - UNL Soybean,eccentricity_weighted_map,0.4300453680560421,False,a
+LMA,ANGERS - UNL Soybean,closeness_weighted_map,0.4939009157266671,False,a
+LMA,ANGERS - UNL Soybean,degree_map,0.6574373862933526,True,a
+LMA,ANGERS - LOPEX,hsr,0.7866006729646622,False,a
+LMA,ANGERS - LOPEX,eccentricity_weighted_map,0.7431892135007002,False,a
+LMA,ANGERS - LOPEX,closeness_weighted_map,0.7412569066364457,False,a
+LMA,ANGERS - LOPEX,degree_map,0.5519359075141326,False,a
+LMA,LOPEX - UCAM Maize,hsr,0.0296179840313382,False,a
+LMA,LOPEX - UCAM Maize,eccentricity_weighted_map,0.1119723716613942,False,a
+LMA,LOPEX - UCAM Maize,closeness_weighted_map,-0.0157275907168805,False,a
+LMA,LOPEX - UCAM Maize,degree_map,0.5104191378286902,True,a
+LMA,LOPEX - UNL Maize,hsr,0.2035720525454524,False,a
+LMA,LOPEX - UNL Maize,eccentricity_weighted_map,0.1653913373938723,False,a
+LMA,LOPEX - UNL Maize,closeness_weighted_map,0.3411966405709558,True,a
+LMA,LOPEX - UNL Maize,degree_map,0.1449335655879944,False,a
+LMA,LOPEX - UNL Sorghum,hsr,0.5998561228625823,False,a
+LMA,LOPEX - UNL Sorghum,eccentricity_weighted_map,0.4400623619395798,False,a
+LMA,LOPEX - UNL Sorghum,closeness_weighted_map,0.6946581723809098,True,a
+LMA,LOPEX - UNL Sorghum,degree_map,0.5524202651105556,False,a
+LMA,LOPEX - UNL Soybean,hsr,0.5150340396712584,False,a
+LMA,LOPEX - UNL Soybean,eccentricity_weighted_map,0.6395149048847599,False,a
+LMA,LOPEX - UNL Soybean,closeness_weighted_map,0.7679643742422664,False,a
+LMA,LOPEX - UNL Soybean,degree_map,0.7766734875305601,True,a
+LMA,LOPEX - ANGERS,hsr,0.8195882745905979,False,a
+LMA,LOPEX - ANGERS,eccentricity_weighted_map,0.4677578761806104,False,a
+LMA,LOPEX - ANGERS,closeness_weighted_map,0.8268432833596929,True,a
+LMA,LOPEX - ANGERS,degree_map,0.8117069431986923,False,a
+N,UCAM Maize - UNL Maize,hsr,0.7729925833073387,False,c
+N,UCAM Maize - UNL Maize,eccentricity_weighted_map,0.7484233006717772,False,c
+N,UCAM Maize - UNL Maize,closeness_weighted_map,0.8267888117345222,True,c
+N,UCAM Maize - UNL Maize,degree_map,0.7817251099863634,False,c
+N,UCAM Maize - UNL Sorghum,hsr,0.6950638036817529,False,c
+N,UCAM Maize - UNL Sorghum,eccentricity_weighted_map,0.619945374103658,False,c
+N,UCAM Maize - UNL Sorghum,closeness_weighted_map,0.7831304624551974,True,c
+N,UCAM Maize - UNL Sorghum,degree_map,0.7126254259452572,False,c
+N,UCAM Maize - UNL Soybean,hsr,0.8623739942368225,False,c
+N,UCAM Maize - UNL Soybean,eccentricity_weighted_map,0.8692834641381655,True,c
+N,UCAM Maize - UNL Soybean,closeness_weighted_map,0.8354587607874454,False,c
+N,UCAM Maize - UNL Soybean,degree_map,0.7649892151623765,False,c
+N,UCAM Maize - UNL Camelina,hsr,0.3762967488365453,False,c
+N,UCAM Maize - UNL Camelina,eccentricity_weighted_map,0.4491997261293099,False,c
+N,UCAM Maize - UNL Camelina,closeness_weighted_map,0.6175178301990827,True,c
+N,UCAM Maize - UNL Camelina,degree_map,0.3043598737638905,False,c
+N,UCAM Maize - LOPEX,hsr,0.3330975713282328,False,c
+N,UCAM Maize - LOPEX,eccentricity_weighted_map,0.1291113087096513,False,c
+N,UCAM Maize - LOPEX,closeness_weighted_map,0.1684983418555678,False,c
+N,UCAM Maize - LOPEX,degree_map,-0.2319382300409124,False,c
+N,UNL Maize - UCAM Maize,hsr,0.6074290744581379,False,c
+N,UNL Maize - UCAM Maize,eccentricity_weighted_map,0.6574937510769236,True,c
+N,UNL Maize - UCAM Maize,closeness_weighted_map,0.602495853384014,False,c
+N,UNL Maize - UCAM Maize,degree_map,0.6025041712851886,False,c
+N,UNL Maize - UNL Sorghum,hsr,0.840197214790125,False,c
+N,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.7508772873413064,False,c
+N,UNL Maize - UNL Sorghum,closeness_weighted_map,0.8417864183265779,False,c
+N,UNL Maize - UNL Sorghum,degree_map,0.8478826161851164,True,c
+N,UNL Maize - UNL Soybean,hsr,0.8917922052587559,False,c
+N,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.8976179290666237,True,c
+N,UNL Maize - UNL Soybean,closeness_weighted_map,0.8920424332575156,False,c
+N,UNL Maize - UNL Soybean,degree_map,0.8738325524676129,False,c
+N,UNL Maize - UNL Camelina,hsr,0.3155592342518146,False,c
+N,UNL Maize - UNL Camelina,eccentricity_weighted_map,0.3149165754881449,False,c
+N,UNL Maize - UNL Camelina,closeness_weighted_map,0.276970824952153,False,c
+N,UNL Maize - UNL Camelina,degree_map,-0.07639873108687,False,c
+N,UNL Maize - LOPEX,hsr,0.3162437107809773,False,c
+N,UNL Maize - LOPEX,eccentricity_weighted_map,0.2911633616859052,False,c
+N,UNL Maize - LOPEX,closeness_weighted_map,0.2485419566504812,False,c
+N,UNL Maize - LOPEX,degree_map,-0.3125051700496526,False,c
+N,UNL Sorghum - UCAM Maize,hsr,0.5474432172666788,False,c
+N,UNL Sorghum - UCAM Maize,eccentricity_weighted_map,0.5847107951860185,False,c
+N,UNL Sorghum - UCAM Maize,closeness_weighted_map,0.5249834798887193,False,c
+N,UNL Sorghum - UCAM Maize,degree_map,0.6202891134722994,True,c
+N,UNL Sorghum - UNL Maize,hsr,0.8401882671699492,False,c
+N,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.8355980683014753,False,c
+N,UNL Sorghum - UNL Maize,closeness_weighted_map,0.8289855692380423,False,c
+N,UNL Sorghum - UNL Maize,degree_map,0.8080321552613726,False,c
+N,UNL Sorghum - UNL Soybean,hsr,0.8360086617005591,False,c
+N,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.8434795240663916,False,c
+N,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.8831216283585964,True,c
+N,UNL Sorghum - UNL Soybean,degree_map,0.7263485842453674,False,c
+N,UNL Sorghum - UNL Camelina,hsr,-0.1862920924266413,False,c
+N,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,-0.4850849036287317,False,c
+N,UNL Sorghum - UNL Camelina,closeness_weighted_map,0.3088081632842545,True,c
+N,UNL Sorghum - UNL Camelina,degree_map,0.2261325757502994,False,c
+N,UNL Sorghum - LOPEX,hsr,0.3438530706185291,False,c
+N,UNL Sorghum - LOPEX,eccentricity_weighted_map,0.3477585691653035,True,c
+N,UNL Sorghum - LOPEX,closeness_weighted_map,0.3253615853043342,False,c
+N,UNL Sorghum - LOPEX,degree_map,-0.1619794070576358,False,c
+N,UNL Soybean - UCAM Maize,hsr,0.2408264383750621,False,c
+N,UNL Soybean - UCAM Maize,eccentricity_weighted_map,0.5013478767452522,False,c
+N,UNL Soybean - UCAM Maize,closeness_weighted_map,0.5356268634216953,False,c
+N,UNL Soybean - UCAM Maize,degree_map,0.5644736352113737,True,c
+N,UNL Soybean - UNL Maize,hsr,0.1171472967940087,False,c
+N,UNL Soybean - UNL Maize,eccentricity_weighted_map,0.2725408833602691,False,c
+N,UNL Soybean - UNL Maize,closeness_weighted_map,0.5537487823067695,False,c
+N,UNL Soybean - UNL Maize,degree_map,0.6493468285578456,True,c
+N,UNL Soybean - UNL Sorghum,hsr,0.011462892703165,False,c
+N,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,0.5097815689344389,False,c
+N,UNL Soybean - UNL Sorghum,closeness_weighted_map,0.6635489810584705,False,c
+N,UNL Soybean - UNL Sorghum,degree_map,0.7001607875795515,True,c
+N,UNL Soybean - UNL Camelina,hsr,0.4204155753542143,False,c
+N,UNL Soybean - UNL Camelina,eccentricity_weighted_map,0.0073684628148697,False,c
+N,UNL Soybean - UNL Camelina,closeness_weighted_map,0.426908172295128,True,c
+N,UNL Soybean - UNL Camelina,degree_map,-0.3947860417226492,False,c
+N,UNL Soybean - LOPEX,hsr,0.2237892509144038,False,c
+N,UNL Soybean - LOPEX,eccentricity_weighted_map,0.1682771486677645,False,c
+N,UNL Soybean - LOPEX,closeness_weighted_map,-0.2226438234718644,False,c
+N,UNL Soybean - LOPEX,degree_map,-0.1841926373792652,False,c
+N,UNL Camelina - UCAM Maize,hsr,0.5795973601620742,False,c
+N,UNL Camelina - UCAM Maize,eccentricity_weighted_map,0.4296501305749667,False,c
+N,UNL Camelina - UCAM Maize,closeness_weighted_map,0.5253970923378304,False,c
+N,UNL Camelina - UCAM Maize,degree_map,0.4283226520310475,False,c
+N,UNL Camelina - UNL Maize,hsr,0.6308631851575335,False,c
+N,UNL Camelina - UNL Maize,eccentricity_weighted_map,0.4545718165048573,False,c
+N,UNL Camelina - UNL Maize,closeness_weighted_map,0.5913481252204723,False,c
+N,UNL Camelina - UNL Maize,degree_map,0.3940873642343612,False,c
+N,UNL Camelina - UNL Sorghum,hsr,-0.0504275875258458,False,c
+N,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,-0.3068623015339394,False,c
+N,UNL Camelina - UNL Sorghum,closeness_weighted_map,-0.2912147519180861,False,c
+N,UNL Camelina - UNL Sorghum,degree_map,0.2176442466201955,True,c
+N,UNL Camelina - UNL Soybean,hsr,0.8114143062638582,False,c
+N,UNL Camelina - UNL Soybean,eccentricity_weighted_map,0.3941474221653991,False,c
+N,UNL Camelina - UNL Soybean,closeness_weighted_map,0.6805155020342322,False,c
+N,UNL Camelina - UNL Soybean,degree_map,0.5113399925674358,False,c
+N,UNL Camelina - LOPEX,hsr,0.5841118573467837,False,c
+N,UNL Camelina - LOPEX,eccentricity_weighted_map,0.2309036251462299,False,c
+N,UNL Camelina - LOPEX,closeness_weighted_map,0.3239473149048952,False,c
+N,UNL Camelina - LOPEX,degree_map,0.0641371369371172,False,c
+N,LOPEX - UCAM Maize,hsr,0.4751828105345663,False,c
+N,LOPEX - UCAM Maize,eccentricity_weighted_map,0.2750307333146434,False,c
+N,LOPEX - UCAM Maize,closeness_weighted_map,0.3819399627089458,False,c
+N,LOPEX - UCAM Maize,degree_map,0.1801197748500334,False,c
+N,LOPEX - UNL Maize,hsr,0.0681944203898477,False,c
+N,LOPEX - UNL Maize,eccentricity_weighted_map,0.0015264934650166,False,c
+N,LOPEX - UNL Maize,closeness_weighted_map,0.0067518372836735,False,c
+N,LOPEX - UNL Maize,degree_map,-0.0979248028104912,False,c
+N,LOPEX - UNL Sorghum,hsr,0.2773684003784469,False,c
+N,LOPEX - UNL Sorghum,eccentricity_weighted_map,0.1099784646048164,False,c
+N,LOPEX - UNL Sorghum,closeness_weighted_map,0.1578001097978452,False,c
+N,LOPEX - UNL Sorghum,degree_map,0.0419385150285348,False,c
+N,LOPEX - UNL Soybean,hsr,0.7635977666243636,False,c
+N,LOPEX - UNL Soybean,eccentricity_weighted_map,0.7420581143113973,False,c
+N,LOPEX - UNL Soybean,closeness_weighted_map,0.8671009991202976,True,c
+N,LOPEX - UNL Soybean,degree_map,0.7405812887750086,False,c
+N,LOPEX - UNL Camelina,hsr,0.1933834695634689,False,c
+N,LOPEX - UNL Camelina,eccentricity_weighted_map,0.6483228749257619,True,c
+N,LOPEX - UNL Camelina,closeness_weighted_map,0.1716158931932265,False,c
+N,LOPEX - UNL Camelina,degree_map,-0.2189588418295046,False,c
+CHL,UNL Maize - UNL Sorghum,hsr,0.9137225353358188,False,b
+CHL,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.8352421704089351,False,b
+CHL,UNL Maize - UNL Sorghum,closeness_weighted_map,0.8982289711194903,False,b
+CHL,UNL Maize - UNL Sorghum,degree_map,0.8871028314645739,False,b
+CHL,UNL Maize - UNL Soybean,hsr,0.5775685888786113,False,b
+CHL,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.669027303162653,False,b
+CHL,UNL Maize - UNL Soybean,closeness_weighted_map,0.6415514640982858,False,b
+CHL,UNL Maize - UNL Soybean,degree_map,0.6706791325690745,True,b
+CHL,UNL Maize - ANGERS,hsr,0.6312116689291067,False,b
+CHL,UNL Maize - ANGERS,eccentricity_weighted_map,0.2446717634381252,False,b
+CHL,UNL Maize - ANGERS,closeness_weighted_map,0.328721432097527,False,b
+CHL,UNL Maize - ANGERS,degree_map,0.8144127021438359,True,b
+CHL,UNL Maize - LOPEX,hsr,0.5906950069598356,False,b
+CHL,UNL Maize - LOPEX,eccentricity_weighted_map,0.3009677545821195,False,b
+CHL,UNL Maize - LOPEX,closeness_weighted_map,0.3739601386884479,False,b
+CHL,UNL Maize - LOPEX,degree_map,0.551542569210818,False,b
+CHL,UNL Sorghum - UNL Maize,hsr,0.8659149200368363,False,b
+CHL,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.8593473735958013,False,b
+CHL,UNL Sorghum - UNL Maize,closeness_weighted_map,0.7861024642091934,False,b
+CHL,UNL Sorghum - UNL Maize,degree_map,0.9172341432996995,True,b
+CHL,UNL Sorghum - UNL Soybean,hsr,0.6602434903945084,False,b
+CHL,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.7627395036859885,True,b
+CHL,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.5536050451633984,False,b
+CHL,UNL Sorghum - UNL Soybean,degree_map,0.6380118735190796,False,b
+CHL,UNL Sorghum - ANGERS,hsr,0.3047101534783492,False,b
+CHL,UNL Sorghum - ANGERS,eccentricity_weighted_map,0.4470635459257941,False,b
+CHL,UNL Sorghum - ANGERS,closeness_weighted_map,0.188352392753693,False,b
+CHL,UNL Sorghum - ANGERS,degree_map,0.7580289763376565,True,b
+CHL,UNL Sorghum - LOPEX,hsr,0.5167296032681797,False,b
+CHL,UNL Sorghum - LOPEX,eccentricity_weighted_map,0.4571133471856579,False,b
+CHL,UNL Sorghum - LOPEX,closeness_weighted_map,0.5143490240000401,False,b
+CHL,UNL Sorghum - LOPEX,degree_map,0.349237488946686,False,b
+CHL,UNL Soybean - UNL Maize,hsr,0.4471782662778012,False,b
+CHL,UNL Soybean - UNL Maize,eccentricity_weighted_map,0.5243339386057444,False,b
+CHL,UNL Soybean - UNL Maize,closeness_weighted_map,0.673885390448423,False,b
+CHL,UNL Soybean - UNL Maize,degree_map,0.8494277510860537,True,b
+CHL,UNL Soybean - UNL Sorghum,hsr,-0.3701157591906175,False,b
+CHL,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,0.3806727600348212,False,b
+CHL,UNL Soybean - UNL Sorghum,closeness_weighted_map,0.6853046085288959,False,b
+CHL,UNL Soybean - UNL Sorghum,degree_map,0.7618185971034859,True,b
+CHL,UNL Soybean - ANGERS,hsr,0.4191779976054125,False,b
+CHL,UNL Soybean - ANGERS,eccentricity_weighted_map,0.1964844845201812,False,b
+CHL,UNL Soybean - ANGERS,closeness_weighted_map,0.2192246933777053,False,b
+CHL,UNL Soybean - ANGERS,degree_map,0.8595683117140412,True,b
+CHL,UNL Soybean - LOPEX,hsr,0.3428810110223036,False,b
+CHL,UNL Soybean - LOPEX,eccentricity_weighted_map,0.3052921058788766,False,b
+CHL,UNL Soybean - LOPEX,closeness_weighted_map,-0.1074448272942344,False,b
+CHL,UNL Soybean - LOPEX,degree_map,0.4941751370788703,True,b
+CHL,ANGERS - UNL Maize,hsr,0.9315272401945224,False,b
+CHL,ANGERS - UNL Maize,eccentricity_weighted_map,0.9283034432106766,False,b
+CHL,ANGERS - UNL Maize,closeness_weighted_map,0.93736767761586,True,b
+CHL,ANGERS - UNL Maize,degree_map,0.7720098610800554,False,b
+CHL,ANGERS - UNL Sorghum,hsr,0.8634184672044006,False,b
+CHL,ANGERS - UNL Sorghum,eccentricity_weighted_map,0.8725890097065526,True,b
+CHL,ANGERS - UNL Sorghum,closeness_weighted_map,0.8655297953782133,False,b
+CHL,ANGERS - UNL Sorghum,degree_map,0.6994266837202154,False,b
+CHL,ANGERS - UNL Soybean,hsr,0.559133029845759,False,b
+CHL,ANGERS - UNL Soybean,eccentricity_weighted_map,0.5744467208501682,False,b
+CHL,ANGERS - UNL Soybean,closeness_weighted_map,0.5975519316119678,False,b
+CHL,ANGERS - UNL Soybean,degree_map,0.7306376702133017,True,b
+CHL,ANGERS - LOPEX,hsr,0.5581320616866622,False,b
+CHL,ANGERS - LOPEX,eccentricity_weighted_map,0.5335498049551193,False,b
+CHL,ANGERS - LOPEX,closeness_weighted_map,0.552754120042579,False,b
+CHL,ANGERS - LOPEX,degree_map,0.3143843238263077,False,b
+CHL,LOPEX - UNL Maize,hsr,0.5523397707271107,False,b
+CHL,LOPEX - UNL Maize,eccentricity_weighted_map,0.730644291654303,False,b
+CHL,LOPEX - UNL Maize,closeness_weighted_map,0.7823620071698811,True,b
+CHL,LOPEX - UNL Maize,degree_map,0.450711623150595,False,b
+CHL,LOPEX - UNL Sorghum,hsr,0.4230181034056275,False,b
+CHL,LOPEX - UNL Sorghum,eccentricity_weighted_map,0.3626940963839547,False,b
+CHL,LOPEX - UNL Sorghum,closeness_weighted_map,0.6906022089206401,True,b
+CHL,LOPEX - UNL Sorghum,degree_map,0.4010861939422823,False,b
+CHL,LOPEX - UNL Soybean,hsr,-0.0128265739649349,False,b
+CHL,LOPEX - UNL Soybean,eccentricity_weighted_map,0.0692102968873467,True,b
+CHL,LOPEX - UNL Soybean,closeness_weighted_map,0.0484409013286039,False,b
+CHL,LOPEX - UNL Soybean,degree_map,-0.2614099316285277,False,b
+CHL,LOPEX - ANGERS,hsr,0.3492733561543489,False,b
+CHL,LOPEX - ANGERS,eccentricity_weighted_map,0.311636265977585,False,b
+CHL,LOPEX - ANGERS,closeness_weighted_map,0.2518716567384763,False,b
+CHL,LOPEX - ANGERS,degree_map,0.5674901932806458,True,b
+Mg,UNL Maize - UNL Sorghum,hsr,0.5507726156337469,False,g
+Mg,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.5389114314819455,False,g
+Mg,UNL Maize - UNL Sorghum,closeness_weighted_map,0.5785481769898988,False,g
+Mg,UNL Maize - UNL Sorghum,degree_map,0.6094699274272302,True,g
+Mg,UNL Maize - UNL Soybean,hsr,0.2680145854143484,False,g
+Mg,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.3102533387423334,False,g
+Mg,UNL Maize - UNL Soybean,closeness_weighted_map,0.3420183643587325,True,g
+Mg,UNL Maize - UNL Soybean,degree_map,-0.0054860021216647,False,g
+Mg,UNL Maize - UNL Camelina,hsr,0.3228411587066445,False,g
+Mg,UNL Maize - UNL Camelina,eccentricity_weighted_map,0.4022087375043381,False,g
+Mg,UNL Maize - UNL Camelina,closeness_weighted_map,0.2889989460925836,False,g
+Mg,UNL Maize - UNL Camelina,degree_map,0.4272455539302395,True,g
+Mg,UNL Sorghum - UNL Maize,hsr,0.7032964135403208,False,g
+Mg,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.6728781128516935,False,g
+Mg,UNL Sorghum - UNL Maize,closeness_weighted_map,0.6958981075071243,False,g
+Mg,UNL Sorghum - UNL Maize,degree_map,0.467507821630633,False,g
+Mg,UNL Sorghum - UNL Soybean,hsr,-0.0595609309068395,False,g
+Mg,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.262154457832586,True,g
+Mg,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.0193657119769635,False,g
+Mg,UNL Sorghum - UNL Soybean,degree_map,0.2149786753770467,False,g
+Mg,UNL Sorghum - UNL Camelina,hsr,0.4216681274049089,False,g
+Mg,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,0.2114905618023456,False,g
+Mg,UNL Sorghum - UNL Camelina,closeness_weighted_map,0.1969693721450326,False,g
+Mg,UNL Sorghum - UNL Camelina,degree_map,0.1199804503083313,False,g
+Mg,UNL Soybean - UNL Maize,hsr,0.3325380342666189,False,g
+Mg,UNL Soybean - UNL Maize,eccentricity_weighted_map,0.2010385094662508,False,g
+Mg,UNL Soybean - UNL Maize,closeness_weighted_map,0.3064368591000296,False,g
+Mg,UNL Soybean - UNL Maize,degree_map,0.2804788986494351,False,g
+Mg,UNL Soybean - UNL Sorghum,hsr,0.4165730580291515,False,g
+Mg,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,0.4028666223094266,False,g
+Mg,UNL Soybean - UNL Sorghum,closeness_weighted_map,0.5335224022897365,False,g
+Mg,UNL Soybean - UNL Sorghum,degree_map,0.5764908935976583,True,g
+Mg,UNL Soybean - UNL Camelina,hsr,0.3873702785960149,False,g
+Mg,UNL Soybean - UNL Camelina,eccentricity_weighted_map,0.3615298362676448,False,g
+Mg,UNL Soybean - UNL Camelina,closeness_weighted_map,0.1528640567364038,False,g
+Mg,UNL Soybean - UNL Camelina,degree_map,-0.064729766963449,False,g
+Mg,UNL Camelina - UNL Maize,hsr,0.4138076815775885,False,g
+Mg,UNL Camelina - UNL Maize,eccentricity_weighted_map,0.1696590754087158,False,g
+Mg,UNL Camelina - UNL Maize,closeness_weighted_map,0.1914708373830372,False,g
+Mg,UNL Camelina - UNL Maize,degree_map,0.3297147970294613,False,g
+Mg,UNL Camelina - UNL Sorghum,hsr,0.4999525169106321,False,g
+Mg,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,-0.259297403991614,False,g
+Mg,UNL Camelina - UNL Sorghum,closeness_weighted_map,0.2246606167078327,False,g
+Mg,UNL Camelina - UNL Sorghum,degree_map,0.3760084564343023,False,g
+Mg,UNL Camelina - UNL Soybean,hsr,0.0250610641890418,False,g
+Mg,UNL Camelina - UNL Soybean,eccentricity_weighted_map,-0.1990636985303283,False,g
+Mg,UNL Camelina - UNL Soybean,closeness_weighted_map,-0.1816154162698226,False,g
+Mg,UNL Camelina - UNL Soybean,degree_map,-0.1057948514767316,False,g
+S,UNL Maize - UNL Sorghum,hsr,0.2215133559815845,False,h
+S,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.1014488001679471,False,h
+S,UNL Maize - UNL Sorghum,closeness_weighted_map,0.49354319546355,False,h
+S,UNL Maize - UNL Sorghum,degree_map,0.7239618836592991,True,h
+S,UNL Maize - UNL Soybean,hsr,0.7286532883967227,False,h
+S,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.7733620592141522,True,h
+S,UNL Maize - UNL Soybean,closeness_weighted_map,0.7310117686465535,False,h
+S,UNL Maize - UNL Soybean,degree_map,0.2862712274171597,False,h
+S,UNL Maize - UNL Camelina,hsr,0.4128263773389211,False,h
+S,UNL Maize - UNL Camelina,eccentricity_weighted_map,0.4348210509578526,True,h
+S,UNL Maize - UNL Camelina,closeness_weighted_map,0.2981965492519917,False,h
+S,UNL Maize - UNL Camelina,degree_map,-0.5845795730208287,False,h
+S,UNL Sorghum - UNL Maize,hsr,0.4665167351956535,False,h
+S,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.4590498478641591,False,h
+S,UNL Sorghum - UNL Maize,closeness_weighted_map,0.3969472188752504,False,h
+S,UNL Sorghum - UNL Maize,degree_map,0.4784064639460493,True,h
+S,UNL Sorghum - UNL Soybean,hsr,0.7538316120801634,False,h
+S,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.6833556791525803,False,h
+S,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.8036450195566348,True,h
+S,UNL Sorghum - UNL Soybean,degree_map,0.6553646837916947,False,h
+S,UNL Sorghum - UNL Camelina,hsr,0.1083834126336696,False,h
+S,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,-0.1617693829201045,False,h
+S,UNL Sorghum - UNL Camelina,closeness_weighted_map,0.250700219555044,False,h
+S,UNL Sorghum - UNL Camelina,degree_map,0.446396683586247,True,h
+S,UNL Soybean - UNL Maize,hsr,0.2346518342594327,False,h
+S,UNL Soybean - UNL Maize,eccentricity_weighted_map,-0.0588787988927103,False,h
+S,UNL Soybean - UNL Maize,closeness_weighted_map,0.1013046551166555,False,h
+S,UNL Soybean - UNL Maize,degree_map,0.3970277252819367,True,h
+S,UNL Soybean - UNL Sorghum,hsr,0.264388341195138,False,h
+S,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,-0.0126735247733037,False,h
+S,UNL Soybean - UNL Sorghum,closeness_weighted_map,-0.1413944699021813,False,h
+S,UNL Soybean - UNL Sorghum,degree_map,0.6913594158121394,True,h
+S,UNL Soybean - UNL Camelina,hsr,0.4078371119026503,False,h
+S,UNL Soybean - UNL Camelina,eccentricity_weighted_map,-0.3801844438632678,False,h
+S,UNL Soybean - UNL Camelina,closeness_weighted_map,0.4577709551944012,True,h
+S,UNL Soybean - UNL Camelina,degree_map,-0.2736715160128846,False,h
+S,UNL Camelina - UNL Maize,hsr,0.5751884929712936,False,h
+S,UNL Camelina - UNL Maize,eccentricity_weighted_map,0.1177031367769754,False,h
+S,UNL Camelina - UNL Maize,closeness_weighted_map,0.5519759689796373,False,h
+S,UNL Camelina - UNL Maize,degree_map,0.5169586387127916,False,h
+S,UNL Camelina - UNL Sorghum,hsr,0.6166452116288752,False,h
+S,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,0.2314864509504519,False,h
+S,UNL Camelina - UNL Sorghum,closeness_weighted_map,0.5311775880968277,False,h
+S,UNL Camelina - UNL Sorghum,degree_map,0.818355976340132,True,h
+S,UNL Camelina - UNL Soybean,hsr,0.6995085358084167,False,h
+S,UNL Camelina - UNL Soybean,eccentricity_weighted_map,0.6702334783414363,False,h
+S,UNL Camelina - UNL Soybean,closeness_weighted_map,0.7881412823417112,True,h
+S,UNL Camelina - UNL Soybean,degree_map,0.422700028604453,False,h
+LWC,UNL Maize - UNL Sorghum,hsr,0.4613336463769201,False,i
+LWC,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.40043230029783,False,i
+LWC,UNL Maize - UNL Sorghum,closeness_weighted_map,0.3632119076797057,False,i
+LWC,UNL Maize - UNL Sorghum,degree_map,0.4726652181814954,True,i
+LWC,UNL Maize - UNL Soybean,hsr,0.5356974965813983,False,i
+LWC,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.4778117323191702,False,i
+LWC,UNL Maize - UNL Soybean,closeness_weighted_map,0.5464613410934434,True,i
+LWC,UNL Maize - UNL Soybean,degree_map,0.4551532647122566,False,i
+LWC,UNL Maize - UNL Camelina,hsr,-0.1416824452548175,False,i
+LWC,UNL Maize - UNL Camelina,eccentricity_weighted_map,-0.0993742971483636,False,i
+LWC,UNL Maize - UNL Camelina,closeness_weighted_map,-0.0653744904562271,False,i
+LWC,UNL Maize - UNL Camelina,degree_map,0.3095989041121618,True,i
+LWC,UNL Sorghum - UNL Maize,hsr,0.324577978692631,False,i
+LWC,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.4396234128042622,True,i
+LWC,UNL Sorghum - UNL Maize,closeness_weighted_map,0.3208503288100333,False,i
+LWC,UNL Sorghum - UNL Maize,degree_map,0.3530733925791098,False,i
+LWC,UNL Sorghum - UNL Soybean,hsr,0.5371804699776689,False,i
+LWC,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.4963229199302849,False,i
+LWC,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.5366492016675887,False,i
+LWC,UNL Sorghum - UNL Soybean,degree_map,0.2661828870683982,False,i
+LWC,UNL Sorghum - UNL Camelina,hsr,0.5856265325520773,False,i
+LWC,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,0.2364984527098432,False,i
+LWC,UNL Sorghum - UNL Camelina,closeness_weighted_map,0.221652651783573,False,i
+LWC,UNL Sorghum - UNL Camelina,degree_map,0.239971465875936,False,i
+LWC,UNL Soybean - UNL Maize,hsr,0.2641612888011301,False,i
+LWC,UNL Soybean - UNL Maize,eccentricity_weighted_map,0.2814826611117535,False,i
+LWC,UNL Soybean - UNL Maize,closeness_weighted_map,0.2296470148760062,False,i
+LWC,UNL Soybean - UNL Maize,degree_map,0.4556706258502215,True,i
+LWC,UNL Soybean - UNL Sorghum,hsr,0.4587255538989312,False,i
+LWC,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,0.3354659958362802,False,i
+LWC,UNL Soybean - UNL Sorghum,closeness_weighted_map,0.5861531966352924,True,i
+LWC,UNL Soybean - UNL Sorghum,degree_map,0.5664487843200325,False,i
+LWC,UNL Soybean - UNL Camelina,hsr,0.2597540356635175,False,i
+LWC,UNL Soybean - UNL Camelina,eccentricity_weighted_map,-0.2831544324749563,False,i
+LWC,UNL Soybean - UNL Camelina,closeness_weighted_map,0.2582251598155098,False,i
+LWC,UNL Soybean - UNL Camelina,degree_map,-0.2023651842863946,False,i
+LWC,UNL Camelina - UNL Maize,hsr,-0.1454694419495872,False,i
+LWC,UNL Camelina - UNL Maize,eccentricity_weighted_map,-0.1160819651325287,False,i
+LWC,UNL Camelina - UNL Maize,closeness_weighted_map,-0.2622455848947322,False,i
+LWC,UNL Camelina - UNL Maize,degree_map,-0.1580838795781177,False,i
+LWC,UNL Camelina - UNL Sorghum,hsr,-0.1702294145271266,False,i
+LWC,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,-0.169650726788538,False,i
+LWC,UNL Camelina - UNL Sorghum,closeness_weighted_map,-0.3917030107380281,False,i
+LWC,UNL Camelina - UNL Sorghum,degree_map,-0.3760038350690732,False,i
+LWC,UNL Camelina - UNL Soybean,hsr,0.3128668621679593,False,i
+LWC,UNL Camelina - UNL Soybean,eccentricity_weighted_map,0.0277384473990464,False,i
+LWC,UNL Camelina - UNL Soybean,closeness_weighted_map,-0.0460876518016044,False,i
+LWC,UNL Camelina - UNL Soybean,degree_map,-0.025771717867286,False,i
+P,UNL Maize - UNL Sorghum,hsr,-0.0290118113125466,False,d
+P,UNL Maize - UNL Sorghum,eccentricity_weighted_map,-0.0607462126005866,False,d
+P,UNL Maize - UNL Sorghum,closeness_weighted_map,-0.1020971402773281,False,d
+P,UNL Maize - UNL Sorghum,degree_map,0.5005741297511097,True,d
+P,UNL Maize - UNL Soybean,hsr,0.6818834529373465,False,d
+P,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.6657223453933068,False,d
+P,UNL Maize - UNL Soybean,closeness_weighted_map,0.6831690167628731,True,d
+P,UNL Maize - UNL Soybean,degree_map,0.3249704047933079,False,d
+P,UNL Maize - UNL Camelina,hsr,0.3004022805259309,False,d
+P,UNL Maize - UNL Camelina,eccentricity_weighted_map,0.1596138422717669,False,d
+P,UNL Maize - UNL Camelina,closeness_weighted_map,0.0578927299526812,False,d
+P,UNL Maize - UNL Camelina,degree_map,-0.4682208631944798,False,d
+P,UNL Sorghum - UNL Maize,hsr,-0.0566935387493676,False,d
+P,UNL Sorghum - UNL Maize,eccentricity_weighted_map,-0.1576119720678383,False,d
+P,UNL Sorghum - UNL Maize,closeness_weighted_map,-0.0044449045370296,False,d
+P,UNL Sorghum - UNL Maize,degree_map,0.166888526184268,True,d
+P,UNL Sorghum - UNL Soybean,hsr,0.6153862441811631,False,d
+P,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.4144198016091852,False,d
+P,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.71902429537149,True,d
+P,UNL Sorghum - UNL Soybean,degree_map,0.3910835371954088,False,d
+P,UNL Sorghum - UNL Camelina,hsr,-0.6859045281676569,False,d
+P,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,-0.4815676634533751,False,d
+P,UNL Sorghum - UNL Camelina,closeness_weighted_map,-0.5653345061595988,False,d
+P,UNL Sorghum - UNL Camelina,degree_map,0.3733380721746754,True,d
+P,UNL Soybean - UNL Maize,hsr,-0.2748055360510066,False,d
+P,UNL Soybean - UNL Maize,eccentricity_weighted_map,-0.0070410627826251,False,d
+P,UNL Soybean - UNL Maize,closeness_weighted_map,-0.1647287686183715,False,d
+P,UNL Soybean - UNL Maize,degree_map,0.3211011274709282,True,d
+P,UNL Soybean - UNL Sorghum,hsr,-0.3290758919274127,False,d
+P,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,-0.3920779603665949,False,d
+P,UNL Soybean - UNL Sorghum,closeness_weighted_map,-0.3180747621316923,False,d
+P,UNL Soybean - UNL Sorghum,degree_map,0.6516234362989044,True,d
+P,UNL Soybean - UNL Camelina,hsr,0.555521006372453,False,d
+P,UNL Soybean - UNL Camelina,eccentricity_weighted_map,-0.2369726817338809,False,d
+P,UNL Soybean - UNL Camelina,closeness_weighted_map,-0.2230529653604621,False,d
+P,UNL Soybean - UNL Camelina,degree_map,-0.1717595275852886,False,d
+P,UNL Camelina - UNL Maize,hsr,-0.0010121742432625,False,d
+P,UNL Camelina - UNL Maize,eccentricity_weighted_map,-0.3166588328143972,False,d
+P,UNL Camelina - UNL Maize,closeness_weighted_map,-0.2579042493854691,False,d
+P,UNL Camelina - UNL Maize,degree_map,0.1106303485594149,True,d
+P,UNL Camelina - UNL Sorghum,hsr,-0.0526892531385132,False,d
+P,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,-0.4786774084179843,False,d
+P,UNL Camelina - UNL Sorghum,closeness_weighted_map,-0.3392377344906338,False,d
+P,UNL Camelina - UNL Sorghum,degree_map,0.4447781260901603,True,d
+P,UNL Camelina - UNL Soybean,hsr,0.3177937849099227,False,d
+P,UNL Camelina - UNL Soybean,eccentricity_weighted_map,0.0475636679260718,False,d
+P,UNL Camelina - UNL Soybean,closeness_weighted_map,0.3667543917764621,True,d
+P,UNL Camelina - UNL Soybean,degree_map,0.1157868019843611,False,d
+K,UNL Maize - UNL Sorghum,hsr,0.5960661071905549,False,e
+K,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.4642539208874514,False,e
+K,UNL Maize - UNL Sorghum,closeness_weighted_map,0.4708082064731627,False,e
+K,UNL Maize - UNL Sorghum,degree_map,0.32157286341106,False,e
+K,UNL Maize - UNL Soybean,hsr,0.549190223605528,False,e
+K,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.593540993569917,False,e
+K,UNL Maize - UNL Soybean,closeness_weighted_map,0.6312703800930157,True,e
+K,UNL Maize - UNL Soybean,degree_map,0.5011506773892245,False,e
+K,UNL Maize - UNL Camelina,hsr,0.2888093774766423,False,e
+K,UNL Maize - UNL Camelina,eccentricity_weighted_map,0.0769106852515835,False,e
+K,UNL Maize - UNL Camelina,closeness_weighted_map,-0.0781348163141338,False,e
+K,UNL Maize - UNL Camelina,degree_map,-0.0649187225616365,False,e
+K,UNL Sorghum - UNL Maize,hsr,0.4212781120913506,False,e
+K,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.4535011366657143,True,e
+K,UNL Sorghum - UNL Maize,closeness_weighted_map,0.43148923000882,False,e
+K,UNL Sorghum - UNL Maize,degree_map,0.284011150422423,False,e
+K,UNL Sorghum - UNL Soybean,hsr,0.3780774268618339,False,e
+K,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.5922849724790347,True,e
+K,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.3621904962739552,False,e
+K,UNL Sorghum - UNL Soybean,degree_map,0.5744662071635946,False,e
+K,UNL Sorghum - UNL Camelina,hsr,0.3082168269917178,False,e
+K,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,-0.0832696940256755,False,e
+K,UNL Sorghum - UNL Camelina,closeness_weighted_map,0.0636998622087611,False,e
+K,UNL Sorghum - UNL Camelina,degree_map,0.2854128587213713,False,e
+K,UNL Soybean - UNL Maize,hsr,0.0057781992278088,False,e
+K,UNL Soybean - UNL Maize,eccentricity_weighted_map,-0.0645900270370765,False,e
+K,UNL Soybean - UNL Maize,closeness_weighted_map,-0.0612270778981054,False,e
+K,UNL Soybean - UNL Maize,degree_map,0.2673657120502061,True,e
+K,UNL Soybean - UNL Sorghum,hsr,0.0112499149186198,False,e
+K,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,-0.0844733746962146,False,e
+K,UNL Soybean - UNL Sorghum,closeness_weighted_map,-0.0755372472083648,False,e
+K,UNL Soybean - UNL Sorghum,degree_map,0.0561232531714002,True,e
+K,UNL Soybean - UNL Camelina,hsr,-0.1036407730863649,False,e
+K,UNL Soybean - UNL Camelina,eccentricity_weighted_map,-0.3270526479720274,False,e
+K,UNL Soybean - UNL Camelina,closeness_weighted_map,0.1137826205718646,True,e
+K,UNL Soybean - UNL Camelina,degree_map,0.0134433090918322,False,e
+K,UNL Camelina - UNL Maize,hsr,-0.2019302864165119,False,e
+K,UNL Camelina - UNL Maize,eccentricity_weighted_map,-0.0906380913909496,False,e
+K,UNL Camelina - UNL Maize,closeness_weighted_map,-0.0659828232660741,False,e
+K,UNL Camelina - UNL Maize,degree_map,-0.0307293708612188,False,e
+K,UNL Camelina - UNL Sorghum,hsr,-0.2647272967504089,False,e
+K,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,0.1834301682632176,True,e
+K,UNL Camelina - UNL Sorghum,closeness_weighted_map,-0.026172967927923,False,e
+K,UNL Camelina - UNL Sorghum,degree_map,0.0723941774136208,False,e
+K,UNL Camelina - UNL Soybean,hsr,-0.3685244030196994,False,e
+K,UNL Camelina - UNL Soybean,eccentricity_weighted_map,-0.2553297020543493,False,e
+K,UNL Camelina - UNL Soybean,closeness_weighted_map,-0.465618924275036,False,e
+K,UNL Camelina - UNL Soybean,degree_map,-0.0595887727019414,False,e
+Ca,UNL Maize - UNL Sorghum,hsr,0.8448730057206428,False,f
+Ca,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.7888429486917918,False,f
+Ca,UNL Maize - UNL Sorghum,closeness_weighted_map,0.5713860711881289,False,f
+Ca,UNL Maize - UNL Sorghum,degree_map,0.4978811468465077,False,f
+Ca,UNL Maize - UNL Soybean,hsr,0.2716337958886672,False,f
+Ca,UNL Maize - UNL Soybean,eccentricity_weighted_map,0.3895642081844569,True,f
+Ca,UNL Maize - UNL Soybean,closeness_weighted_map,0.2483503845375975,False,f
+Ca,UNL Maize - UNL Soybean,degree_map,-0.105807334683997,False,f
+Ca,UNL Maize - UNL Camelina,hsr,0.3683419989888391,False,f
+Ca,UNL Maize - UNL Camelina,eccentricity_weighted_map,0.4524567853320128,False,f
+Ca,UNL Maize - UNL Camelina,closeness_weighted_map,0.5146395328315707,True,f
+Ca,UNL Maize - UNL Camelina,degree_map,0.4553149131830002,False,f
+Ca,UNL Sorghum - UNL Maize,hsr,0.4025188898431543,False,f
+Ca,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.3344675503537965,False,f
+Ca,UNL Sorghum - UNL Maize,closeness_weighted_map,0.4829560418277235,True,f
+Ca,UNL Sorghum - UNL Maize,degree_map,0.2202139813761587,False,f
+Ca,UNL Sorghum - UNL Soybean,hsr,0.1758813801099476,False,f
+Ca,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,0.1681839437931105,False,f
+Ca,UNL Sorghum - UNL Soybean,closeness_weighted_map,0.205986600515611,True,f
+Ca,UNL Sorghum - UNL Soybean,degree_map,-0.0554711251554469,False,f
+Ca,UNL Sorghum - UNL Camelina,hsr,0.6954630243255886,False,f
+Ca,UNL Sorghum - UNL Camelina,eccentricity_weighted_map,0.6377340762237669,False,f
+Ca,UNL Sorghum - UNL Camelina,closeness_weighted_map,0.7578745216690924,True,f
+Ca,UNL Sorghum - UNL Camelina,degree_map,0.2088046159911359,False,f
+Ca,UNL Soybean - UNL Maize,hsr,0.141808506535317,False,f
+Ca,UNL Soybean - UNL Maize,eccentricity_weighted_map,0.0481172360219567,False,f
+Ca,UNL Soybean - UNL Maize,closeness_weighted_map,0.2626679957144294,True,f
+Ca,UNL Soybean - UNL Maize,degree_map,0.2310190105849699,False,f
+Ca,UNL Soybean - UNL Sorghum,hsr,-0.2790498269359491,False,f
+Ca,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,-0.4701913435725942,False,f
+Ca,UNL Soybean - UNL Sorghum,closeness_weighted_map,0.260871217536133,False,f
+Ca,UNL Soybean - UNL Sorghum,degree_map,0.7589738432967928,True,f
+Ca,UNL Soybean - UNL Camelina,hsr,0.2768059807244866,False,f
+Ca,UNL Soybean - UNL Camelina,eccentricity_weighted_map,-0.1404796446071828,False,f
+Ca,UNL Soybean - UNL Camelina,closeness_weighted_map,0.235117091931675,False,f
+Ca,UNL Soybean - UNL Camelina,degree_map,-0.001150784651988,False,f
+Ca,UNL Camelina - UNL Maize,hsr,0.423098060060816,False,f
+Ca,UNL Camelina - UNL Maize,eccentricity_weighted_map,0.3129821954698731,False,f
+Ca,UNL Camelina - UNL Maize,closeness_weighted_map,0.1825228044336455,False,f
+Ca,UNL Camelina - UNL Maize,degree_map,0.4584736425646655,True,f
+Ca,UNL Camelina - UNL Sorghum,hsr,0.3526548821950068,False,f
+Ca,UNL Camelina - UNL Sorghum,eccentricity_weighted_map,0.3342964737090279,False,f
+Ca,UNL Camelina - UNL Sorghum,closeness_weighted_map,-0.0430461866207171,False,f
+Ca,UNL Camelina - UNL Sorghum,degree_map,0.5972553239164573,True,f
+Ca,UNL Camelina - UNL Soybean,hsr,0.1834351184956379,False,f
+Ca,UNL Camelina - UNL Soybean,eccentricity_weighted_map,0.1857958875013653,True,f
+Ca,UNL Camelina - UNL Soybean,closeness_weighted_map,0.1298115331768847,False,f
+Ca,UNL Camelina - UNL Soybean,degree_map,0.0922300143095415,False,f

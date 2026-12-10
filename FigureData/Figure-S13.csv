@@ -1,0 +1,109 @@
+preproc,sp,map,RMSE,bar,annotation
+none,UNL Maize - UNL Sorghum,hsr,0.4779606273499653,HSR,
+none,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.5630889053391472,$e_w$ map,
+none,UNL Maize - UNL Sorghum,closeness_weighted_map,0.4371835629989027,$\eta_w$ map,8.5%
+none,UNL Maize - UNL Sorghum,degree_map,0.4262891833714489,$d$ map,10.8%
+none,UNL Maize - UNL Soybean,hsr,1.2633091202759876,HSR,
+none,UNL Maize - UNL Soybean,eccentricity_weighted_map,1.2077640195391504,$e_w$ map,4.4%
+none,UNL Maize - UNL Soybean,closeness_weighted_map,1.1560330318809606,$\eta_w$ map,8.5%
+none,UNL Maize - UNL Soybean,degree_map,1.9509103425893808,$d$ map,
+none,UNL Sorghum - UNL Maize,hsr,0.41636385303993,HSR,
+none,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.6610550971385194,$e_w$ map,
+none,UNL Sorghum - UNL Maize,closeness_weighted_map,0.7337203946591985,$\eta_w$ map,
+none,UNL Sorghum - UNL Maize,degree_map,0.444917611564381,$d$ map,
+none,UNL Sorghum - UNL Soybean,hsr,1.497448091894359,HSR,
+none,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,2.6838319228826197,$e_w$ map,
+none,UNL Sorghum - UNL Soybean,closeness_weighted_map,2.8513232114823275,$\eta_w$ map,
+none,UNL Sorghum - UNL Soybean,degree_map,2.628688241706369,$d$ map,
+none,UNL Soybean - UNL Maize,hsr,3.1060006999459,HSR,
+none,UNL Soybean - UNL Maize,eccentricity_weighted_map,2.523344867383286,$e_w$ map,18.8%
+none,UNL Soybean - UNL Maize,closeness_weighted_map,1.6836185473294845,$\eta_w$ map,45.8%
+none,UNL Soybean - UNL Maize,degree_map,2.443875950895909,$d$ map,21.3%
+none,UNL Soybean - UNL Sorghum,hsr,2.3301089337794925,HSR,
+none,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,2.383035179018293,$e_w$ map,
+none,UNL Soybean - UNL Sorghum,closeness_weighted_map,1.6816436332830655,$\eta_w$ map,27.8%
+none,UNL Soybean - UNL Sorghum,degree_map,2.8448526428905656,$d$ map,
+snv,UNL Maize - UNL Sorghum,hsr,0.4597777597720885,SNV transformed HSR,
+snv,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.5630889053391472,$e_w$ map,
+snv,UNL Maize - UNL Sorghum,closeness_weighted_map,0.4371835629989027,$\eta_w$ map,4.9%
+snv,UNL Maize - UNL Sorghum,degree_map,0.4262891833714489,$d$ map,7.3%
+snv,UNL Maize - UNL Soybean,hsr,1.3287122210128235,SNV transformed HSR,
+snv,UNL Maize - UNL Soybean,eccentricity_weighted_map,1.2077640195391504,$e_w$ map,9.1%
+snv,UNL Maize - UNL Soybean,closeness_weighted_map,1.1560330318809606,$\eta_w$ map,13.0%
+snv,UNL Maize - UNL Soybean,degree_map,1.9509103425893808,$d$ map,
+snv,UNL Sorghum - UNL Maize,hsr,0.410187138571296,SNV transformed HSR,
+snv,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.6610550971385194,$e_w$ map,
+snv,UNL Sorghum - UNL Maize,closeness_weighted_map,0.7337203946591985,$\eta_w$ map,
+snv,UNL Sorghum - UNL Maize,degree_map,0.444917611564381,$d$ map,
+snv,UNL Sorghum - UNL Soybean,hsr,1.6929080837918395,SNV transformed HSR,
+snv,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,2.6838319228826197,$e_w$ map,
+snv,UNL Sorghum - UNL Soybean,closeness_weighted_map,2.8513232114823275,$\eta_w$ map,
+snv,UNL Sorghum - UNL Soybean,degree_map,2.628688241706369,$d$ map,
+snv,UNL Soybean - UNL Maize,hsr,2.1429937610202723,SNV transformed HSR,
+snv,UNL Soybean - UNL Maize,eccentricity_weighted_map,2.523344867383286,$e_w$ map,
+snv,UNL Soybean - UNL Maize,closeness_weighted_map,1.6836185473294845,$\eta_w$ map,21.4%
+snv,UNL Soybean - UNL Maize,degree_map,2.443875950895909,$d$ map,
+snv,UNL Soybean - UNL Sorghum,hsr,1.5864110307866863,SNV transformed HSR,
+snv,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,2.383035179018293,$e_w$ map,
+snv,UNL Soybean - UNL Sorghum,closeness_weighted_map,1.6816436332830655,$\eta_w$ map,
+snv,UNL Soybean - UNL Sorghum,degree_map,2.8448526428905656,$d$ map,
+d1,UNL Maize - UNL Sorghum,hsr,0.4855308526780403,1st derivative HSR,
+d1,UNL Maize - UNL Sorghum,eccentricity_weighted_map,0.5630889053391472,$e_w$ map,
+d1,UNL Maize - UNL Sorghum,closeness_weighted_map,0.4371835629989027,$\eta_w$ map,10.0%
+d1,UNL Maize - UNL Sorghum,degree_map,0.4262891833714489,$d$ map,12.2%
+d1,UNL Maize - UNL Soybean,hsr,1.025323714482901,1st derivative HSR,
+d1,UNL Maize - UNL Soybean,eccentricity_weighted_map,1.2077640195391504,$e_w$ map,
+d1,UNL Maize - UNL Soybean,closeness_weighted_map,1.1560330318809606,$\eta_w$ map,
+d1,UNL Maize - UNL Soybean,degree_map,1.9509103425893808,$d$ map,
+d1,UNL Sorghum - UNL Maize,hsr,0.4666080212776979,1st derivative HSR,
+d1,UNL Sorghum - UNL Maize,eccentricity_weighted_map,0.6610550971385194,$e_w$ map,
+d1,UNL Sorghum - UNL Maize,closeness_weighted_map,0.7337203946591985,$\eta_w$ map,
+d1,UNL Sorghum - UNL Maize,degree_map,0.444917611564381,$d$ map,4.6%
+d1,UNL Sorghum - UNL Soybean,hsr,1.4137894842545935,1st derivative HSR,
+d1,UNL Sorghum - UNL Soybean,eccentricity_weighted_map,2.6838319228826197,$e_w$ map,
+d1,UNL Sorghum - UNL Soybean,closeness_weighted_map,2.8513232114823275,$\eta_w$ map,
+d1,UNL Sorghum - UNL Soybean,degree_map,2.628688241706369,$d$ map,
+d1,UNL Soybean - UNL Maize,hsr,2.5671314749673684,1st derivative HSR,
+d1,UNL Soybean - UNL Maize,eccentricity_weighted_map,2.523344867383286,$e_w$ map,1.7%
+d1,UNL Soybean - UNL Maize,closeness_weighted_map,1.6836185473294845,$\eta_w$ map,34.4%
+d1,UNL Soybean - UNL Maize,degree_map,2.443875950895909,$d$ map,4.8%
+d1,UNL Soybean - UNL Sorghum,hsr,1.6663220125719105,1st derivative HSR,
+d1,UNL Soybean - UNL Sorghum,eccentricity_weighted_map,2.383035179018293,$e_w$ map,
+d1,UNL Soybean - UNL Sorghum,closeness_weighted_map,1.6816436332830655,$\eta_w$ map,
+d1,UNL Soybean - UNL Sorghum,degree_map,2.8448526428905656,$d$ map,
+snv,UNL Maize - UNL Sorghum,eccentricity_weighted_map_t,0.4740321577536575,SNV transformed $e_w$ map,
+snv,UNL Maize - UNL Sorghum,closeness_weighted_map_t,0.5247378185827987,SNV transformed $\eta_w$ map,
+snv,UNL Maize - UNL Sorghum,degree_map_t,0.4262692866867486,SNV transformed $d$ map,7.3%
+snv,UNL Maize - UNL Soybean,eccentricity_weighted_map_t,0.9859387313044952,SNV transformed $e_w$ map,25.8%
+snv,UNL Maize - UNL Soybean,closeness_weighted_map_t,1.2595076347830358,SNV transformed $\eta_w$ map,5.2%
+snv,UNL Maize - UNL Soybean,degree_map_t,1.9419728468333264,SNV transformed $d$ map,
+snv,UNL Sorghum - UNL Maize,eccentricity_weighted_map_t,0.3806728155000137,SNV transformed $e_w$ map,7.2%
+snv,UNL Sorghum - UNL Maize,closeness_weighted_map_t,0.4453425051807904,SNV transformed $\eta_w$ map,
+snv,UNL Sorghum - UNL Maize,degree_map_t,0.4279990424871989,SNV transformed $d$ map,
+snv,UNL Sorghum - UNL Soybean,eccentricity_weighted_map_t,1.7139117432433328,SNV transformed $e_w$ map,
+snv,UNL Sorghum - UNL Soybean,closeness_weighted_map_t,1.9006823223525395,SNV transformed $\eta_w$ map,
+snv,UNL Sorghum - UNL Soybean,degree_map_t,2.4496924240772944,SNV transformed $d$ map,
+snv,UNL Soybean - UNL Maize,eccentricity_weighted_map_t,2.769110818711043,SNV transformed $e_w$ map,
+snv,UNL Soybean - UNL Maize,closeness_weighted_map_t,1.2466707522776443,SNV transformed $\eta_w$ map,41.8%
+snv,UNL Soybean - UNL Maize,degree_map_t,2.746633143404162,SNV transformed $d$ map,
+snv,UNL Soybean - UNL Sorghum,eccentricity_weighted_map_t,2.346122805913192,SNV transformed $e_w$ map,
+snv,UNL Soybean - UNL Sorghum,closeness_weighted_map_t,1.0789156775579272,SNV transformed $\eta_w$ map,32.0%
+snv,UNL Soybean - UNL Sorghum,degree_map_t,2.4060087068237013,SNV transformed $d$ map,
+d1,UNL Maize - UNL Sorghum,eccentricity_weighted_map_t,0.488864610863585,1st derivative $e_w$ map,
+d1,UNL Maize - UNL Sorghum,closeness_weighted_map_t,0.4726793938950477,1st derivative $\eta_w$ map,2.6%
+d1,UNL Maize - UNL Sorghum,degree_map_t,0.4444271676160372,1st derivative $d$ map,8.5%
+d1,UNL Maize - UNL Soybean,eccentricity_weighted_map_t,0.9834373653859456,1st derivative $e_w$ map,4.1%
+d1,UNL Maize - UNL Soybean,closeness_weighted_map_t,0.9037427021544046,1st derivative $\eta_w$ map,11.9%
+d1,UNL Maize - UNL Soybean,degree_map_t,1.5015872895220246,1st derivative $d$ map,
+d1,UNL Sorghum - UNL Maize,eccentricity_weighted_map_t,0.4873872621029808,1st derivative $e_w$ map,
+d1,UNL Sorghum - UNL Maize,closeness_weighted_map_t,0.4337594885157534,1st derivative $\eta_w$ map,7.0%
+d1,UNL Sorghum - UNL Maize,degree_map_t,0.5102106550182838,1st derivative $d$ map,
+d1,UNL Sorghum - UNL Soybean,eccentricity_weighted_map_t,1.235306389363491,1st derivative $e_w$ map,12.6%
+d1,UNL Sorghum - UNL Soybean,closeness_weighted_map_t,1.142524817412395,1st derivative $\eta_w$ map,19.2%
+d1,UNL Sorghum - UNL Soybean,degree_map_t,2.2042497718909555,1st derivative $d$ map,
+d1,UNL Soybean - UNL Maize,eccentricity_weighted_map_t,2.1846944490546414,1st derivative $e_w$ map,14.9%
+d1,UNL Soybean - UNL Maize,closeness_weighted_map_t,1.4700600235496464,1st derivative $\eta_w$ map,42.7%
+d1,UNL Soybean - UNL Maize,degree_map_t,2.2213033336830765,1st derivative $d$ map,13.5%
+d1,UNL Soybean - UNL Sorghum,eccentricity_weighted_map_t,1.5884832949096594,1st derivative $e_w$ map,4.7%
+d1,UNL Soybean - UNL Sorghum,closeness_weighted_map_t,1.1659205888187756,1st derivative $\eta_w$ map,30.0%
+d1,UNL Soybean - UNL Sorghum,degree_map_t,1.893317837186348,1st derivative $d$ map,

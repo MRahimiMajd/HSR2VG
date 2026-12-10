@@ -1,0 +1,286 @@
+panel,species,trait,map,mean_r,std_r
+a,UCAM Maize,A_sat,hsr,0.62,0.0204443048444298
+a,UCAM Maize,a400,hsr,0.64,0.0507215017485646
+a,UCAM Maize,gsw,hsr,0.52,0.0483307518439084
+a,UCAM Maize,LMA,hsr,0.85,0.0905013802366075
+a,UCAM Maize,SL,hsr,0.35,0.0542884610040292
+a,UCAM Maize,Vpmax,hsr,0.57,0.044319120596059
+a,UCAM Maize,Vmax,hsr,0.77,0.0394521287776302
+a,UCAM Maize,C,hsr,0.35,0.0497126193608007
+a,UCAM Maize,N,hsr,0.77,0.0253386963242828
+a,UCAM Maize,A_sat,betweenness_map,0.42,0.061945290628775
+a,UCAM Maize,a400,betweenness_map,0.44,0.0944546176298079
+a,UCAM Maize,gsw,betweenness_map,0.36,0.0875683628547234
+a,UCAM Maize,LMA,betweenness_map,0.74,0.1000464220155703
+a,UCAM Maize,SL,betweenness_map,0.19,0.0940085614275669
+a,UCAM Maize,Vpmax,betweenness_map,0.37,0.0817964255343869
+a,UCAM Maize,Vmax,betweenness_map,0.57,0.0787649642671323
+a,UCAM Maize,C,betweenness_map,0.12,0.0521959055441739
+a,UCAM Maize,N,betweenness_map,0.6,0.0524475966954879
+a,UCAM Maize,A_sat,betweenness_weighted_map,0.39,0.1632678117395257
+a,UCAM Maize,a400,betweenness_weighted_map,0.34,0.2412327995088801
+a,UCAM Maize,gsw,betweenness_weighted_map,0.27,0.1982600127776562
+a,UCAM Maize,LMA,betweenness_weighted_map,0.63,0.2326227811249211
+a,UCAM Maize,SL,betweenness_weighted_map,0.17,0.1132501597485366
+a,UCAM Maize,Vpmax,betweenness_weighted_map,0.28,0.2119260308751203
+a,UCAM Maize,Vmax,betweenness_weighted_map,0.43,0.27156109931668
+a,UCAM Maize,C,betweenness_weighted_map,0.18,0.0824568213848755
+a,UCAM Maize,N,betweenness_weighted_map,0.59,0.108023489083049
+a,UCAM Maize,A_sat,eigenvector_map,0.24,0.1923509253110141
+a,UCAM Maize,a400,eigenvector_map,0.19,0.1947633125970621
+a,UCAM Maize,gsw,eigenvector_map,0.17,0.1626166305322794
+a,UCAM Maize,LMA,eigenvector_map,0.33,0.249028323254089
+a,UCAM Maize,SL,eigenvector_map,0.12,0.1189319996220193
+a,UCAM Maize,Vpmax,eigenvector_map,0.17,0.1620026088140539
+a,UCAM Maize,Vmax,eigenvector_map,0.29,0.2436189639637373
+a,UCAM Maize,C,eigenvector_map,0.11,0.0832031217690191
+a,UCAM Maize,N,eigenvector_map,0.47,0.2768852648328233
+a,UCAM Maize,A_sat,eigenvector_weighted_map,0.06,0.0821714717413311
+a,UCAM Maize,a400,eigenvector_weighted_map,0.06,0.1412945502905535
+a,UCAM Maize,gsw,eigenvector_weighted_map,0.06,0.1258508926506867
+a,UCAM Maize,LMA,eigenvector_weighted_map,0.03,0.0511815470360526
+a,UCAM Maize,SL,eigenvector_weighted_map,0.05,0.0905505532446651
+a,UCAM Maize,Vpmax,eigenvector_weighted_map,0.06,0.126795312101968
+a,UCAM Maize,Vmax,eigenvector_weighted_map,0.04,0.1578976937915961
+a,UCAM Maize,C,eigenvector_weighted_map,0.05,0.0632569640587325
+a,UCAM Maize,N,eigenvector_weighted_map,0.1,0.1598856064275758
+b,UNL Maize,chl,hsr,0.97,0.0031448512927872
+b,UNL Maize,LMA,hsr,0.72,0.0326303653328713
+b,UNL Maize,Mg,hsr,0.85,0.0222208373300432
+b,UNL Maize,S,hsr,0.77,0.0292839476890564
+b,UNL Maize,LWC,hsr,0.77,0.0324325290390516
+b,UNL Maize,N,hsr,0.91,0.0139456451420143
+b,UNL Maize,P,hsr,0.7,0.0269996756510148
+b,UNL Maize,K,hsr,0.78,0.0255552536605332
+b,UNL Maize,Ca,hsr,0.84,0.0201846085322785
+b,UNL Maize,chl,betweenness_map,0.89,0.0448041235468588
+b,UNL Maize,LMA,betweenness_map,0.47,0.1006422543790053
+b,UNL Maize,Mg,betweenness_map,0.45,0.1049231025941163
+b,UNL Maize,S,betweenness_map,0.59,0.0848044851787723
+b,UNL Maize,LWC,betweenness_map,0.57,0.0896536864824205
+b,UNL Maize,N,betweenness_map,0.78,0.0261860444292138
+b,UNL Maize,P,betweenness_map,0.47,0.0648581064634057
+b,UNL Maize,K,betweenness_map,0.44,0.0840286719162138
+b,UNL Maize,Ca,betweenness_map,0.56,0.1484665536224072
+b,UNL Maize,chl,betweenness_weighted_map,0.89,0.0874986601481968
+b,UNL Maize,LMA,betweenness_weighted_map,0.38,0.2116108039844807
+b,UNL Maize,Mg,betweenness_weighted_map,0.44,0.0780387956126515
+b,UNL Maize,S,betweenness_weighted_map,0.64,0.1079435784876595
+b,UNL Maize,LWC,betweenness_weighted_map,0.46,0.1401031999098577
+b,UNL Maize,N,betweenness_weighted_map,0.82,0.0381450852505383
+b,UNL Maize,P,betweenness_weighted_map,0.44,0.1434941623897686
+b,UNL Maize,K,betweenness_weighted_map,0.36,0.1434042690623616
+b,UNL Maize,Ca,betweenness_weighted_map,0.46,0.191969201164417
+b,UNL Maize,chl,eigenvector_map,0.38,0.3382508754749834
+b,UNL Maize,LMA,eigenvector_map,0.23,0.1785997321716834
+b,UNL Maize,Mg,eigenvector_map,0.15,0.1646150155546196
+b,UNL Maize,S,eigenvector_map,0.23,0.2398733072818077
+b,UNL Maize,LWC,eigenvector_map,0.26,0.2569901182291133
+b,UNL Maize,N,eigenvector_map,0.32,0.3235780531454776
+b,UNL Maize,P,eigenvector_map,0.25,0.2212207814267805
+b,UNL Maize,K,eigenvector_map,0.21,0.1849843577435511
+b,UNL Maize,Ca,eigenvector_map,0.23,0.2098636440356598
+b,UNL Maize,chl,eigenvector_weighted_map,0.24,0.3170783099902179
+b,UNL Maize,LMA,eigenvector_weighted_map,0.05,0.0985172699287522
+b,UNL Maize,Mg,eigenvector_weighted_map,0.09,0.1227371311852798
+b,UNL Maize,S,eigenvector_weighted_map,0.17,0.2362158831417383
+b,UNL Maize,LWC,eigenvector_weighted_map,0.05,0.0968699938717096
+b,UNL Maize,N,eigenvector_weighted_map,0.2,0.263199481689589
+b,UNL Maize,P,eigenvector_weighted_map,0.07,0.1489349807538379
+b,UNL Maize,K,eigenvector_weighted_map,0.04,0.1189064326344862
+b,UNL Maize,Ca,eigenvector_weighted_map,0.14,0.179809421036033
+c,UNL Sorghum,chl,hsr,0.95,0.0091041636667923
+c,UNL Sorghum,LMA,hsr,0.98,0.0037444425236222
+c,UNL Sorghum,Mg,hsr,0.89,0.0142127108552879
+c,UNL Sorghum,S,hsr,0.9,0.0153771460848279
+c,UNL Sorghum,LWC,hsr,0.69,0.057277867244079
+c,UNL Sorghum,N,hsr,0.91,0.0180671023306187
+c,UNL Sorghum,P,hsr,0.8,0.0238145644265978
+c,UNL Sorghum,K,hsr,0.74,0.0370878612389884
+c,UNL Sorghum,Ca,hsr,0.91,0.0120831709848338
+c,UNL Sorghum,chl,betweenness_map,0.84,0.0839221716071087
+c,UNL Sorghum,LMA,betweenness_map,0.77,0.1695505614488719
+c,UNL Sorghum,Mg,betweenness_map,0.61,0.1559419398040407
+c,UNL Sorghum,S,betweenness_map,0.78,0.1011905738434736
+c,UNL Sorghum,LWC,betweenness_map,0.56,0.0817215603930189
+c,UNL Sorghum,N,betweenness_map,0.79,0.0737557936173385
+c,UNL Sorghum,P,betweenness_map,0.63,0.1281635810166099
+c,UNL Sorghum,K,betweenness_map,0.56,0.0945235588431183
+c,UNL Sorghum,Ca,betweenness_map,0.69,0.109330702708969
+c,UNL Sorghum,chl,betweenness_weighted_map,0.69,0.2640798836150532
+c,UNL Sorghum,LMA,betweenness_weighted_map,0.57,0.2802434889899503
+c,UNL Sorghum,Mg,betweenness_weighted_map,0.54,0.1714971366315384
+c,UNL Sorghum,S,betweenness_weighted_map,0.68,0.2416091900086625
+c,UNL Sorghum,LWC,betweenness_weighted_map,0.43,0.247572983784772
+c,UNL Sorghum,N,betweenness_weighted_map,0.67,0.2426318921892138
+c,UNL Sorghum,P,betweenness_weighted_map,0.55,0.2564985602646131
+c,UNL Sorghum,K,betweenness_weighted_map,0.46,0.1834496713469188
+c,UNL Sorghum,Ca,betweenness_weighted_map,0.59,0.1739933704724031
+c,UNL Sorghum,chl,eigenvector_map,0.16,0.2578479489623401
+c,UNL Sorghum,LMA,eigenvector_map,0.18,0.2406552940516025
+c,UNL Sorghum,Mg,eigenvector_map,0.11,0.1942381378821739
+c,UNL Sorghum,S,eigenvector_map,0.19,0.2565559803179154
+c,UNL Sorghum,LWC,eigenvector_map,0.16,0.2595957229008229
+c,UNL Sorghum,N,eigenvector_map,0.17,0.2495165553204936
+c,UNL Sorghum,P,eigenvector_map,0.09,0.2211575470442078
+c,UNL Sorghum,K,eigenvector_map,0.21,0.1989794053564566
+c,UNL Sorghum,Ca,eigenvector_map,0.19,0.2321978417290877
+c,UNL Sorghum,chl,eigenvector_weighted_map,0.04,0.187568213691435
+c,UNL Sorghum,LMA,eigenvector_weighted_map,0.06,0.1120866097451016
+c,UNL Sorghum,Mg,eigenvector_weighted_map,0.04,0.1106941346842432
+c,UNL Sorghum,S,eigenvector_weighted_map,0.05,0.1257979551103379
+c,UNL Sorghum,LWC,eigenvector_weighted_map,0.04,0.1251484891938133
+c,UNL Sorghum,N,eigenvector_weighted_map,0.06,0.1293685142675452
+c,UNL Sorghum,P,eigenvector_weighted_map,0.03,0.1117934810011433
+c,UNL Sorghum,K,eigenvector_weighted_map,0.05,0.0923614940626384
+c,UNL Sorghum,Ca,eigenvector_weighted_map,0.1,0.1634934718190618
+d,UNL Soybean,chl,hsr,0.89,0.0524586129246551
+d,UNL Soybean,LMA,hsr,0.89,0.0363221276473202
+d,UNL Soybean,Mg,hsr,0.72,0.1145553114181602
+d,UNL Soybean,S,hsr,0.84,0.0573384228833281
+d,UNL Soybean,LWC,hsr,0.69,0.1500488357535879
+d,UNL Soybean,N,hsr,0.93,0.0234785401357505
+d,UNL Soybean,P,hsr,0.84,0.0708976723909334
+d,UNL Soybean,K,hsr,0.88,0.0435125811692902
+d,UNL Soybean,Ca,hsr,0.54,0.1697791997654754
+d,UNL Soybean,chl,betweenness_map,0.56,0.2964522540102883
+d,UNL Soybean,LMA,betweenness_map,0.59,0.3909069571941171
+d,UNL Soybean,Mg,betweenness_map,0.42,0.297277196150686
+d,UNL Soybean,S,betweenness_map,0.45,0.300707525909965
+d,UNL Soybean,LWC,betweenness_map,0.41,0.2846246919249326
+d,UNL Soybean,N,betweenness_map,0.58,0.3300310014874382
+d,UNL Soybean,P,betweenness_map,0.45,0.324006548596093
+d,UNL Soybean,K,betweenness_map,0.43,0.3216854801330211
+d,UNL Soybean,Ca,betweenness_map,0.21,0.2276822646375152
+d,UNL Soybean,chl,betweenness_weighted_map,0.8,0.1351271200966448
+d,UNL Soybean,LMA,betweenness_weighted_map,0.74,0.1945484671613619
+d,UNL Soybean,Mg,betweenness_weighted_map,0.54,0.1330720795200023
+d,UNL Soybean,S,betweenness_weighted_map,0.7,0.1381369815489033
+d,UNL Soybean,LWC,betweenness_weighted_map,0.44,0.1368938236064469
+d,UNL Soybean,N,betweenness_weighted_map,0.83,0.1181478989424882
+d,UNL Soybean,P,betweenness_weighted_map,0.74,0.1447673599041579
+d,UNL Soybean,K,betweenness_weighted_map,0.74,0.141431253138706
+d,UNL Soybean,Ca,betweenness_weighted_map,0.25,0.1592496189649864
+d,UNL Soybean,chl,eigenvector_map,0.44,0.2377220630827557
+d,UNL Soybean,LMA,eigenvector_map,0.46,0.2719966874698192
+d,UNL Soybean,Mg,eigenvector_map,0.12,0.2192532721840448
+d,UNL Soybean,S,eigenvector_map,0.52,0.1908675492403483
+d,UNL Soybean,LWC,eigenvector_map,0.33,0.2604166602897033
+d,UNL Soybean,N,eigenvector_map,0.55,0.2397799675950326
+d,UNL Soybean,P,eigenvector_map,0.44,0.2390184239390516
+d,UNL Soybean,K,eigenvector_map,0.53,0.2386226829911711
+d,UNL Soybean,Ca,eigenvector_map,0.07,0.1889935143347448
+d,UNL Soybean,chl,eigenvector_weighted_map,0.31,0.2033961389498675
+d,UNL Soybean,LMA,eigenvector_weighted_map,0.28,0.1620972089832494
+d,UNL Soybean,Mg,eigenvector_weighted_map,0.19,0.1712835596005448
+d,UNL Soybean,S,eigenvector_weighted_map,0.18,0.1463815535337139
+d,UNL Soybean,LWC,eigenvector_weighted_map,0.15,0.1734475784247285
+d,UNL Soybean,N,eigenvector_weighted_map,0.26,0.1713182537738015
+d,UNL Soybean,P,eigenvector_weighted_map,0.17,0.1375592940692341
+d,UNL Soybean,K,eigenvector_weighted_map,0.16,0.2277755425481656
+d,UNL Soybean,Ca,eigenvector_weighted_map,0.14,0.2111874414280398
+e,UNL Camelina,Mg,hsr,0.8,0.0775852351689621
+e,UNL Camelina,S,hsr,0.8,0.0574839532406667
+e,UNL Camelina,LWC,hsr,0.89,0.0358903568012601
+e,UNL Camelina,N,hsr,0.95,0.0216831728761204
+e,UNL Camelina,P,hsr,0.94,0.0220930523324703
+e,UNL Camelina,K,hsr,0.69,0.095380822355094
+e,UNL Camelina,Ca,hsr,0.87,0.0414123961218658
+e,UNL Camelina,Mg,betweenness_map,0.56,0.1775227231542952
+e,UNL Camelina,S,betweenness_map,0.66,0.1282608587421127
+e,UNL Camelina,LWC,betweenness_map,0.74,0.1196702295343061
+e,UNL Camelina,N,betweenness_map,0.74,0.1186813460232788
+e,UNL Camelina,P,betweenness_map,0.78,0.0934863310073346
+e,UNL Camelina,K,betweenness_map,0.42,0.191904248643942
+e,UNL Camelina,Ca,betweenness_map,0.53,0.134999709733256
+e,UNL Camelina,Mg,betweenness_weighted_map,0.62,0.1402919819268042
+e,UNL Camelina,S,betweenness_weighted_map,0.65,0.1348635600607383
+e,UNL Camelina,LWC,betweenness_weighted_map,0.85,0.0732443317799832
+e,UNL Camelina,N,betweenness_weighted_map,0.73,0.1352502129873369
+e,UNL Camelina,P,betweenness_weighted_map,0.81,0.0899978046760904
+e,UNL Camelina,K,betweenness_weighted_map,0.51,0.1968943678011234
+e,UNL Camelina,Ca,betweenness_weighted_map,0.72,0.134863746491486
+e,UNL Camelina,Mg,eigenvector_map,0.13,0.2789079203435519
+e,UNL Camelina,S,eigenvector_map,0.24,0.3098227148093843
+e,UNL Camelina,LWC,eigenvector_map,0.31,0.3279482680439368
+e,UNL Camelina,N,eigenvector_map,0.32,0.2990688465658582
+e,UNL Camelina,P,eigenvector_map,0.34,0.299097795581913
+e,UNL Camelina,K,eigenvector_map,0.06,0.3121416953813223
+e,UNL Camelina,Ca,eigenvector_map,0.16,0.2705971744962393
+e,UNL Camelina,Mg,eigenvector_weighted_map,0.17,0.226870098103531
+e,UNL Camelina,S,eigenvector_weighted_map,0.2,0.2946910045521793
+e,UNL Camelina,LWC,eigenvector_weighted_map,0.18,0.1992507029896457
+e,UNL Camelina,N,eigenvector_weighted_map,0.19,0.263765005099941
+e,UNL Camelina,P,eigenvector_weighted_map,0.27,0.3004990245053924
+e,UNL Camelina,K,eigenvector_weighted_map,0.15,0.2742012826410726
+e,UNL Camelina,Ca,eigenvector_weighted_map,0.19,0.278471567503449
+f,LOPEX,CHL,hsr,0.82,0.0318089469557951
+f,LOPEX,CAR,hsr,0.76,0.0511827058147542
+f,LOPEX,EWT,hsr,0.97,0.011012444101941
+f,LOPEX,LMA,hsr,0.97,0.0073599763227442
+f,LOPEX,FW,hsr,0.94,0.0303716067111272
+f,LOPEX,DW,hsr,0.92,0.0210918740423236
+f,LOPEX,LT,hsr,0.92,0.0354899542900798
+f,LOPEX,Carb.,hsr,0.83,0.035015748273002
+f,LOPEX,Nit,hsr,0.88,0.0282805734208745
+f,LOPEX,CHL,betweenness_map,0.35,0.2286120311061512
+f,LOPEX,CAR,betweenness_map,0.29,0.2004300569273672
+f,LOPEX,EWT,betweenness_map,0.76,0.0900753096749457
+f,LOPEX,LMA,betweenness_map,0.56,0.1446801904616129
+f,LOPEX,FW,betweenness_map,0.67,0.114483116128045
+f,LOPEX,DW,betweenness_map,0.52,0.1387385636099114
+f,LOPEX,LT,betweenness_map,0.67,0.0938216296243546
+f,LOPEX,Carb.,betweenness_map,0.4,0.1018097226774612
+f,LOPEX,Nit,betweenness_map,0.48,0.1556687806904009
+f,LOPEX,CHL,betweenness_weighted_map,0.46,0.1134206837097349
+f,LOPEX,CAR,betweenness_weighted_map,0.42,0.1397320625966846
+f,LOPEX,EWT,betweenness_weighted_map,0.68,0.1565963093759438
+f,LOPEX,LMA,betweenness_weighted_map,0.54,0.1612424528080125
+f,LOPEX,FW,betweenness_weighted_map,0.66,0.1292853227048506
+f,LOPEX,DW,betweenness_weighted_map,0.54,0.1411730824323398
+f,LOPEX,LT,betweenness_weighted_map,0.57,0.1306804823973833
+f,LOPEX,Carb.,betweenness_weighted_map,0.45,0.1474982722045528
+f,LOPEX,Nit,betweenness_weighted_map,0.47,0.1107142354060346
+f,LOPEX,CHL,eigenvector_map,0.32,0.1532520699961026
+f,LOPEX,CAR,eigenvector_map,0.26,0.1404100963111186
+f,LOPEX,EWT,eigenvector_map,0.62,0.3786023162190733
+f,LOPEX,LMA,eigenvector_map,0.27,0.1722335698310242
+f,LOPEX,FW,eigenvector_map,0.54,0.3428965550417533
+f,LOPEX,DW,eigenvector_map,0.23,0.2046558159500739
+f,LOPEX,LT,eigenvector_map,0.57,0.2895108495286137
+f,LOPEX,Carb.,eigenvector_map,0.3,0.1897330178827285
+f,LOPEX,Nit,eigenvector_map,0.43,0.2785695336564286
+f,LOPEX,CHL,eigenvector_weighted_map,0.1,0.2124647039435177
+f,LOPEX,CAR,eigenvector_weighted_map,0.05,0.2055482293038611
+f,LOPEX,EWT,eigenvector_weighted_map,0.36,0.2243255831925804
+f,LOPEX,LMA,eigenvector_weighted_map,0.09,0.116256091228656
+f,LOPEX,FW,eigenvector_weighted_map,0.3,0.2202973645029806
+f,LOPEX,DW,eigenvector_weighted_map,0.09,0.1159412568629405
+f,LOPEX,LT,eigenvector_weighted_map,0.3,0.2165595067080718
+f,LOPEX,Carb.,eigenvector_weighted_map,0.14,0.1580846690830182
+f,LOPEX,Nit,eigenvector_weighted_map,0.18,0.1907040298866272
+g,ANGERS,CHL,hsr,0.97,0.0102183896316259
+g,ANGERS,CAR,hsr,0.92,0.0260960760596113
+g,ANGERS,ANT,hsr,0.8,0.0751741776673576
+g,ANGERS,EWT,hsr,0.96,0.0144200521234145
+g,ANGERS,LMA,hsr,0.97,0.0222897642734395
+g,ANGERS,CHL,betweenness_map,0.67,0.1948926697577189
+g,ANGERS,CAR,betweenness_map,0.58,0.2246166883391866
+g,ANGERS,ANT,betweenness_map,0.34,0.1233596480980625
+g,ANGERS,EWT,betweenness_map,0.74,0.1630881527877327
+g,ANGERS,LMA,betweenness_map,0.67,0.2046083889150056
+g,ANGERS,CHL,betweenness_weighted_map,0.75,0.2011562876161667
+g,ANGERS,CAR,betweenness_weighted_map,0.69,0.1936638690771215
+g,ANGERS,ANT,betweenness_weighted_map,0.15,0.1897733739633127
+g,ANGERS,EWT,betweenness_weighted_map,0.8,0.1636571396227693
+g,ANGERS,LMA,betweenness_weighted_map,0.59,0.2605548587204991
+g,ANGERS,CHL,eigenvector_map,0.42,0.3032428609095797
+g,ANGERS,CAR,eigenvector_map,0.41,0.2398996129736624
+g,ANGERS,ANT,eigenvector_map,0.31,0.2885017088195015
+g,ANGERS,EWT,eigenvector_map,0.57,0.2257503342223591
+g,ANGERS,LMA,eigenvector_map,0.6,0.2424576174032381
+g,ANGERS,CHL,eigenvector_weighted_map,0.37,0.3898330214544899
+g,ANGERS,CAR,eigenvector_weighted_map,0.34,0.3860010862342384
+g,ANGERS,ANT,eigenvector_weighted_map,0.33,0.3410539997632976
+g,ANGERS,EWT,eigenvector_weighted_map,0.49,0.1792169691220653
+g,ANGERS,LMA,eigenvector_weighted_map,0.41,0.361843251922178

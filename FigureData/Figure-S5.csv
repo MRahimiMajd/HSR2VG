@@ -1,0 +1,229 @@
+panel,species,trait,map,mean_r2,std_r2
+a,UCAM Maize,A_sat,hsr,0.38,0.0279213970774053
+a,UCAM Maize,a400,hsr,0.39,0.0655314277804937
+a,UCAM Maize,gsw,hsr,0.25,0.0543844192556907
+a,UCAM Maize,LMA,hsr,0.73,0.1425136604345382
+a,UCAM Maize,SL,hsr,0.08,0.0425657662173253
+a,UCAM Maize,Vpmax,hsr,0.3,0.0616112396329089
+a,UCAM Maize,Vmax,hsr,0.58,0.0640248725107002
+a,UCAM Maize,C,hsr,0.11,0.0417005085528842
+a,UCAM Maize,N,hsr,0.59,0.0394760482691495
+a,UCAM Maize,A_sat,closeness_weighted_map,0.37,0.0250977402412759
+a,UCAM Maize,a400,closeness_weighted_map,0.37,0.0755383987643722
+a,UCAM Maize,gsw,closeness_weighted_map,0.24,0.0752393667827704
+a,UCAM Maize,LMA,closeness_weighted_map,0.71,0.140288694622036
+a,UCAM Maize,SL,closeness_weighted_map,0.06,0.0401139957703332
+a,UCAM Maize,Vpmax,closeness_weighted_map,0.27,0.0567279286229949
+a,UCAM Maize,Vmax,closeness_weighted_map,0.55,0.0947800678685527
+a,UCAM Maize,C,closeness_weighted_map,0.1,0.0378925959386035
+a,UCAM Maize,N,closeness_weighted_map,0.59,0.0407347633705226
+a,UCAM Maize,A_sat,eccentricity_weighted_map,0.35,0.030758097767786
+a,UCAM Maize,a400,eccentricity_weighted_map,0.33,0.1648974825635835
+a,UCAM Maize,gsw,eccentricity_weighted_map,0.2,0.0685629349769017
+a,UCAM Maize,LMA,eccentricity_weighted_map,0.71,0.1412443279538377
+a,UCAM Maize,SL,eccentricity_weighted_map,0.04,0.0656083972869966
+a,UCAM Maize,Vpmax,eccentricity_weighted_map,0.25,0.1145116345526176
+a,UCAM Maize,Vmax,eccentricity_weighted_map,0.49,0.2005026376371062
+a,UCAM Maize,C,eccentricity_weighted_map,0.09,0.0354738618655955
+a,UCAM Maize,N,eccentricity_weighted_map,0.59,0.0419014492204244
+a,UCAM Maize,A_sat,degree_map,0.32,0.0309523811454905
+a,UCAM Maize,a400,degree_map,0.32,0.0815624594885302
+a,UCAM Maize,gsw,degree_map,0.18,0.0597092799475314
+a,UCAM Maize,LMA,degree_map,0.7,0.1391879630312049
+a,UCAM Maize,SL,degree_map,0.07,0.038672918157182
+a,UCAM Maize,Vpmax,degree_map,0.24,0.0670752408161045
+a,UCAM Maize,Vmax,degree_map,0.51,0.0629083271282498
+a,UCAM Maize,C,degree_map,0.06,0.0376653828000129
+a,UCAM Maize,N,degree_map,0.55,0.0449725856449268
+b,UNL Maize,chl,hsr,0.94,0.0054380148360194
+b,UNL Maize,LMA,hsr,0.5,0.0545894344315238
+b,UNL Maize,Mg,hsr,0.7,0.0490729606951658
+b,UNL Maize,S,hsr,0.56,0.0580916320987113
+b,UNL Maize,LWC,hsr,0.59,0.0521878201538527
+b,UNL Maize,N,hsr,0.82,0.0223228136885988
+b,UNL Maize,P,hsr,0.46,0.0522850310423164
+b,UNL Maize,K,hsr,0.6,0.049088976999616
+b,UNL Maize,Ca,hsr,0.71,0.0381329881357339
+b,UNL Maize,chl,closeness_weighted_map,0.93,0.0063199909039089
+b,UNL Maize,LMA,closeness_weighted_map,0.5,0.043429609282112
+b,UNL Maize,Mg,closeness_weighted_map,0.67,0.0526535773312707
+b,UNL Maize,S,closeness_weighted_map,0.53,0.0695463417876772
+b,UNL Maize,LWC,closeness_weighted_map,0.58,0.0491899688243159
+b,UNL Maize,N,closeness_weighted_map,0.83,0.0168017352518009
+b,UNL Maize,P,closeness_weighted_map,0.46,0.0447939313589225
+b,UNL Maize,K,closeness_weighted_map,0.55,0.0546411944959296
+b,UNL Maize,Ca,closeness_weighted_map,0.69,0.0355463980693204
+b,UNL Maize,chl,eccentricity_weighted_map,0.93,0.0068145875005493
+b,UNL Maize,LMA,eccentricity_weighted_map,0.49,0.0440047142944245
+b,UNL Maize,Mg,eccentricity_weighted_map,0.69,0.0490699574732131
+b,UNL Maize,S,eccentricity_weighted_map,0.55,0.0655685380812701
+b,UNL Maize,LWC,eccentricity_weighted_map,0.58,0.0456949458235989
+b,UNL Maize,N,eccentricity_weighted_map,0.82,0.0206808021524361
+b,UNL Maize,P,eccentricity_weighted_map,0.44,0.064422182156905
+b,UNL Maize,K,eccentricity_weighted_map,0.58,0.0516653438831731
+b,UNL Maize,Ca,eccentricity_weighted_map,0.72,0.0343759382219919
+b,UNL Maize,chl,degree_map,0.93,0.0063583568919818
+b,UNL Maize,LMA,degree_map,0.46,0.0508425682556793
+b,UNL Maize,Mg,degree_map,0.3,0.0574359595968421
+b,UNL Maize,S,degree_map,0.49,0.0643458981613657
+b,UNL Maize,LWC,degree_map,0.52,0.0510827453972664
+b,UNL Maize,N,degree_map,0.79,0.0199386611482403
+b,UNL Maize,P,degree_map,0.36,0.0547968907579379
+b,UNL Maize,K,degree_map,0.36,0.0481171013159149
+b,UNL Maize,Ca,degree_map,0.48,0.0458761644062842
+c,UNL Sorghum,chl,hsr,0.89,0.0167721616168317
+c,UNL Sorghum,LMA,hsr,0.96,0.0075260501564058
+c,UNL Sorghum,Mg,hsr,0.78,0.0270144548711118
+c,UNL Sorghum,S,hsr,0.81,0.0253328660530666
+c,UNL Sorghum,LWC,hsr,0.44,0.0800934896382691
+c,UNL Sorghum,N,hsr,0.82,0.0245463205903997
+c,UNL Sorghum,P,hsr,0.64,0.0509346352182801
+c,UNL Sorghum,K,hsr,0.52,0.0937191137422471
+c,UNL Sorghum,Ca,hsr,0.83,0.028908183035976
+c,UNL Sorghum,chl,closeness_weighted_map,0.89,0.015724123509625
+c,UNL Sorghum,LMA,closeness_weighted_map,0.95,0.0102526160254728
+c,UNL Sorghum,Mg,closeness_weighted_map,0.78,0.0528209187344792
+c,UNL Sorghum,S,closeness_weighted_map,0.8,0.0620508340193484
+c,UNL Sorghum,LWC,closeness_weighted_map,0.46,0.0552479678180316
+c,UNL Sorghum,N,closeness_weighted_map,0.82,0.037043549361995
+c,UNL Sorghum,P,closeness_weighted_map,0.62,0.041802249249132
+c,UNL Sorghum,K,closeness_weighted_map,0.5,0.0703146431085796
+c,UNL Sorghum,Ca,closeness_weighted_map,0.82,0.0538798284482353
+c,UNL Sorghum,chl,eccentricity_weighted_map,0.88,0.0205001967780109
+c,UNL Sorghum,LMA,eccentricity_weighted_map,0.94,0.0226758696458091
+c,UNL Sorghum,Mg,eccentricity_weighted_map,0.74,0.1092037000827639
+c,UNL Sorghum,S,eccentricity_weighted_map,0.79,0.0553009543223476
+c,UNL Sorghum,LWC,eccentricity_weighted_map,0.44,0.076136845031137
+c,UNL Sorghum,N,eccentricity_weighted_map,0.82,0.0630171948091635
+c,UNL Sorghum,P,eccentricity_weighted_map,0.62,0.0444528588332972
+c,UNL Sorghum,K,eccentricity_weighted_map,0.49,0.0922819806866912
+c,UNL Sorghum,Ca,eccentricity_weighted_map,0.83,0.0359608103284759
+c,UNL Sorghum,chl,degree_map,0.86,0.0320277769918244
+c,UNL Sorghum,LMA,degree_map,0.93,0.0105947606454284
+c,UNL Sorghum,Mg,degree_map,0.58,0.0450879976714512
+c,UNL Sorghum,S,degree_map,0.79,0.0303629101907833
+c,UNL Sorghum,LWC,degree_map,0.43,0.0773891520786107
+c,UNL Sorghum,N,degree_map,0.79,0.0339622704694198
+c,UNL Sorghum,P,degree_map,0.62,0.0435593613269596
+c,UNL Sorghum,K,degree_map,0.45,0.062955298846055
+c,UNL Sorghum,Ca,degree_map,0.7,0.0400902776297736
+d,UNL Soybean,chl,hsr,0.77,0.0922991165021867
+d,UNL Soybean,LMA,hsr,0.77,0.0698321352860392
+d,UNL Soybean,Mg,hsr,0.37,0.1940004963246739
+d,UNL Soybean,S,hsr,0.64,0.140491428985534
+d,UNL Soybean,LWC,hsr,0.37,0.2018270117311664
+d,UNL Soybean,N,hsr,0.86,0.0643886478746055
+d,UNL Soybean,P,hsr,0.64,0.0882260751482725
+d,UNL Soybean,K,hsr,0.74,0.1335402841613784
+d,UNL Soybean,Ca,hsr,0.12,0.233874456356163
+d,UNL Soybean,chl,closeness_weighted_map,0.77,0.1027144238436898
+d,UNL Soybean,LMA,closeness_weighted_map,0.74,0.13281162001554
+d,UNL Soybean,Mg,closeness_weighted_map,0.52,0.240702302716232
+d,UNL Soybean,S,closeness_weighted_map,0.68,0.1792443899567514
+d,UNL Soybean,LWC,closeness_weighted_map,0.36,0.2233326031174821
+d,UNL Soybean,N,closeness_weighted_map,0.87,0.065540780184699
+d,UNL Soybean,P,closeness_weighted_map,0.56,0.1922015860886955
+d,UNL Soybean,K,closeness_weighted_map,0.74,0.1070872298115349
+d,UNL Soybean,Ca,closeness_weighted_map,0.1,0.5228971918336422
+d,UNL Soybean,chl,eccentricity_weighted_map,0.81,0.0901817259712104
+d,UNL Soybean,LMA,eccentricity_weighted_map,0.74,0.1371371708468032
+d,UNL Soybean,Mg,eccentricity_weighted_map,0.46,0.1762309265520069
+d,UNL Soybean,S,eccentricity_weighted_map,0.68,0.1238878583156942
+d,UNL Soybean,LWC,eccentricity_weighted_map,0.39,0.2286673064201618
+d,UNL Soybean,N,eccentricity_weighted_map,0.84,0.090927913804946
+d,UNL Soybean,P,eccentricity_weighted_map,0.57,0.0876559701779219
+d,UNL Soybean,K,eccentricity_weighted_map,0.78,0.0966168285655471
+d,UNL Soybean,Ca,eccentricity_weighted_map,0.07,0.2194798271753179
+d,UNL Soybean,chl,degree_map,0.8,0.0895222914279483
+d,UNL Soybean,LMA,degree_map,0.8,0.0544327124168173
+d,UNL Soybean,Mg,degree_map,0.43,0.1829161466223779
+d,UNL Soybean,S,degree_map,0.74,0.0752915156355952
+d,UNL Soybean,LWC,degree_map,0.36,0.1968446587652824
+d,UNL Soybean,N,degree_map,0.87,0.055910618885322
+d,UNL Soybean,P,degree_map,0.7,0.0700511782140327
+d,UNL Soybean,K,degree_map,0.74,0.0769311929939136
+d,UNL Soybean,Ca,degree_map,0.12,0.2394862279838295
+e,UNL Camelina,Mg,hsr,0.59,0.1471544468719288
+e,UNL Camelina,S,hsr,0.53,0.1653545735177945
+e,UNL Camelina,LWC,hsr,0.76,0.0811482226032792
+e,UNL Camelina,N,hsr,0.88,0.0449251560740424
+e,UNL Camelina,P,hsr,0.87,0.0384224908517676
+e,UNL Camelina,K,hsr,0.36,0.1972031468614783
+e,UNL Camelina,Ca,hsr,0.7,0.0941266866849283
+e,UNL Camelina,Mg,closeness_weighted_map,0.71,0.1216766223613925
+e,UNL Camelina,S,closeness_weighted_map,0.59,0.1564708820096139
+e,UNL Camelina,LWC,closeness_weighted_map,0.79,0.085450999247855
+e,UNL Camelina,N,closeness_weighted_map,0.87,0.0575680511100433
+e,UNL Camelina,P,closeness_weighted_map,0.85,0.057178906647317
+e,UNL Camelina,K,closeness_weighted_map,0.4,0.2574786364578393
+e,UNL Camelina,Ca,closeness_weighted_map,0.76,0.082302021615489
+e,UNL Camelina,Mg,eccentricity_weighted_map,0.56,0.2340390575181722
+e,UNL Camelina,S,eccentricity_weighted_map,0.53,0.2015215284137911
+e,UNL Camelina,LWC,eccentricity_weighted_map,0.74,0.0918663682946984
+e,UNL Camelina,N,eccentricity_weighted_map,0.84,0.0790232723458813
+e,UNL Camelina,P,eccentricity_weighted_map,0.82,0.0680144895309741
+e,UNL Camelina,K,eccentricity_weighted_map,0.28,0.178578163411116
+e,UNL Camelina,Ca,eccentricity_weighted_map,0.71,0.0827536983604971
+e,UNL Camelina,Mg,degree_map,0.53,0.1613967488658105
+e,UNL Camelina,S,degree_map,0.51,0.156752540402136
+e,UNL Camelina,LWC,degree_map,0.78,0.0990714607601174
+e,UNL Camelina,N,degree_map,0.8,0.0727050594985271
+e,UNL Camelina,P,degree_map,0.82,0.0562976019574205
+e,UNL Camelina,K,degree_map,0.2,0.2041610017682545
+e,UNL Camelina,Ca,degree_map,0.56,0.128363232563524
+f,LOPEX,CHL,hsr,0.63,0.0891243668754378
+f,LOPEX,CAR,hsr,0.53,0.1203360427417178
+f,LOPEX,EWT,hsr,0.94,0.0209525937282659
+f,LOPEX,LMA,hsr,0.94,0.0161136598629393
+f,LOPEX,FW,hsr,0.88,0.0533990351855741
+f,LOPEX,DW,hsr,0.84,0.0510898094558608
+f,LOPEX,LT,hsr,0.83,0.0918609168681131
+f,LOPEX,Carb.,hsr,0.67,0.0680729359914655
+f,LOPEX,Nit,hsr,0.76,0.0539399593671955
+f,LOPEX,CHL,closeness_weighted_map,0.6,0.0820968099376451
+f,LOPEX,CAR,closeness_weighted_map,0.52,0.1235985664779413
+f,LOPEX,EWT,closeness_weighted_map,0.94,0.0198129877174569
+f,LOPEX,LMA,closeness_weighted_map,0.91,0.0229450909980165
+f,LOPEX,FW,closeness_weighted_map,0.85,0.0706246124352737
+f,LOPEX,DW,closeness_weighted_map,0.8,0.0711259409959473
+f,LOPEX,LT,closeness_weighted_map,0.79,0.0978040072024697
+f,LOPEX,Carb.,closeness_weighted_map,0.62,0.0689394946278779
+f,LOPEX,Nit,closeness_weighted_map,0.76,0.0591063490981065
+f,LOPEX,CHL,eccentricity_weighted_map,0.57,0.0860402156221644
+f,LOPEX,CAR,eccentricity_weighted_map,0.46,0.1464064980144126
+f,LOPEX,EWT,eccentricity_weighted_map,0.92,0.0410522559466546
+f,LOPEX,LMA,eccentricity_weighted_map,0.91,0.0595033042924556
+f,LOPEX,FW,eccentricity_weighted_map,0.82,0.078060439125542
+f,LOPEX,DW,eccentricity_weighted_map,0.81,0.0676938948209479
+f,LOPEX,LT,eccentricity_weighted_map,0.71,0.1268835405825899
+f,LOPEX,Carb.,eccentricity_weighted_map,0.5,0.2867245741016921
+f,LOPEX,Nit,eccentricity_weighted_map,0.69,0.1078987743399875
+f,LOPEX,CHL,degree_map,0.48,0.0804622567482476
+f,LOPEX,CAR,degree_map,0.4,0.0635146322793162
+f,LOPEX,EWT,degree_map,0.93,0.0215378504938362
+f,LOPEX,LMA,degree_map,0.78,0.0463742650526689
+f,LOPEX,FW,degree_map,0.85,0.055686935087919
+f,LOPEX,DW,degree_map,0.7,0.0502300080829114
+f,LOPEX,LT,degree_map,0.78,0.0812215673779273
+f,LOPEX,Carb.,degree_map,0.45,0.0878185418301805
+f,LOPEX,Nit,degree_map,0.57,0.0626969834885637
+g,ANGERS,CHL,hsr,0.94,0.0221319566037349
+g,ANGERS,CAR,hsr,0.85,0.047382582849011
+g,ANGERS,ANT,hsr,0.54,0.2711700517018754
+g,ANGERS,EWT,hsr,0.92,0.0290491584107125
+g,ANGERS,LMA,hsr,0.94,0.0400393707994636
+g,ANGERS,CHL,closeness_weighted_map,0.94,0.0242583796819292
+g,ANGERS,CAR,closeness_weighted_map,0.86,0.0424027643429347
+g,ANGERS,ANT,closeness_weighted_map,0.54,0.2508241567434789
+g,ANGERS,EWT,closeness_weighted_map,0.92,0.0298324349834081
+g,ANGERS,LMA,closeness_weighted_map,0.93,0.045845029988903
+g,ANGERS,CHL,eccentricity_weighted_map,0.94,0.0168251487364635
+g,ANGERS,CAR,eccentricity_weighted_map,0.86,0.0423629813245718
+g,ANGERS,ANT,eccentricity_weighted_map,0.64,0.1562112925947442
+g,ANGERS,EWT,eccentricity_weighted_map,0.89,0.0343104497909709
+g,ANGERS,LMA,eccentricity_weighted_map,0.83,0.1424995488774562
+g,ANGERS,CHL,degree_map,0.92,0.0272961602030048
+g,ANGERS,CAR,degree_map,0.82,0.0531229287389742
+g,ANGERS,ANT,degree_map,0.73,0.0994281477519518
+g,ANGERS,EWT,degree_map,0.93,0.0296737042433519
+g,ANGERS,LMA,degree_map,0.89,0.0532949243847712
